@@ -1,0 +1,441 @@
+{
+  "project": "csir-net-mathematical-sciences-pyq",
+  "file_count": 87,
+  "files": [
+    {
+      "path": ".env.example",
+      "size_bytes": 144,
+      "sha256": "4f67b318ea6f83bcf2cbd1dbba28ca561366f52a279392e1dd8827ab941cb035"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 336,
+      "sha256": "131e00e79d5a086e79d69b2a8ebf8aa09eca6e37e7ad7d5a3021637491dd7def"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 63,
+      "sha256": "e95e9f1a39ec4755f0d25a48849c8734556f36b74d3cef5716190c964815d917"
+    },
+    {
+      "path": "GEMINI.md",
+      "size_bytes": 526,
+      "sha256": "89aa28adc819f850b00b8537a2fc5f53ee5432cd0ea1f213f0a5b1e9ec3338b4"
+    },
+    {
+      "path": "GEMINI_HANDOFF_PROMPT.md",
+      "size_bytes": 4548,
+      "sha256": "53d43f5e9d5dd952ff9e11b6e6197abd9370ffd0566cffc8db6ada0418de3b1b"
+    },
+    {
+      "path": "GITHUB_UPLOAD_GUIDE.md",
+      "size_bytes": 1123,
+      "sha256": "720f19b2f3f57b51ccd1c7094f6340c9f2c9e20672ecf2afb0f878ba2a00c60a"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4703,
+      "sha256": "160ca7bffd5d02489c0940823e0ee4577086c28817bd8352f87eb6510368e0b2"
+    },
+    {
+      "path": "database/master.schema.json",
+      "size_bytes": 18321,
+      "sha256": "8dc94545e027be7b1cefe572f58f113098d5d83a109ef36ea0f939c19595075d"
+    },
+    {
+      "path": "database/schema.sql",
+      "size_bytes": 12318,
+      "sha256": "601ec8207c6f5478e02c4610992b31c296792866dbeab61d5ad71e4fd70da1c7"
+    },
+    {
+      "path": "database/seed-june-2011.sql",
+      "size_bytes": 579936,
+      "sha256": "c2bc74100db48556519d0a50fedbeaae6677854fd6c53dd3bd71058391a35b8c"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "size_bytes": 965,
+      "sha256": "5274ba1bd60d3b129a195ea829c52dc6791b31f163d5588782515dbbe34d4b79"
+    },
+    {
+      "path": "docs/BUILD_STATUS.md",
+      "size_bytes": 674,
+      "sha256": "50d8c86947e7a44cf450d8b7bb3e62b884212cfccfdbd103f9e0c2a309b36fe6"
+    },
+    {
+      "path": "docs/DATA_STATUS.md",
+      "size_bytes": 1713,
+      "sha256": "7a7a96cb485bd8f2886733c35bd1794c3816e6c695e909ebeea8790a45b9425d"
+    },
+    {
+      "path": "docs/PHONE_WORKFLOW.md",
+      "size_bytes": 964,
+      "sha256": "cad35bbd3306f9438a08952c02ad9d96cac67a6088c276cb503f9bf8952a8a94"
+    },
+    {
+      "path": "docs/SOURCE_FILE_LIMITATIONS.md",
+      "size_bytes": 849,
+      "sha256": "9314af2a8455efb6846dffa2f7aaede2aecf1e432947cfe2b55fc6ddc60e2b11"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 504,
+      "sha256": "655fad86dbf5a59017ac95a2543a3eac686961118e5db08697b0d0f780a02fc0"
+    },
+    {
+      "path": "original-delivery-archives/CSIR-MS-2011-JUNE-COMPLETE-PACKAGE.zip",
+      "size_bytes": 3363606,
+      "sha256": "671f1d0f34e4077537be4ea45314fbfc63996d5efbd249cac9e1b10fd34d2563"
+    },
+    {
+      "path": "original-delivery-archives/CSIR-MS-2011-JUNE-VISUAL-ASSETS.zip",
+      "size_bytes": 1459143,
+      "sha256": "f9c68db20d5306d20eaf9d4dd796c897d075d3b7230d30e07bd665a1aed0aaf1"
+    },
+    {
+      "path": "package.json",
+      "size_bytes": 499,
+      "sha256": "d6733e49cbfc4a81b74b6adb24a0382cae9e4dbb22d9382b87f1e5c5d69177b8"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q003-STEM-01.png",
+      "size_bytes": 19307,
+      "sha256": "ce33dc5382b09fe1c8ad9757239eb220d1f0a66771a34af671cb33e166043333"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-1.png",
+      "size_bytes": 4910,
+      "sha256": "225dd8843ffec8fe1091b4e1b127433b996c417eba07ac487859fd21a356bb4c"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-2.png",
+      "size_bytes": 3001,
+      "sha256": "1bbcb58dfbb4caa431ee095e21db2bc4a4fd581e35c1ad4c9433ae0e3544402d"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-3.png",
+      "size_bytes": 8194,
+      "sha256": "2ff5f3ed3eeb9d260f619b6d034e6f9ee13b4187aaae89211ff019e891beb5ac"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-4.png",
+      "size_bytes": 3903,
+      "sha256": "9bfd6b1784df171ee8c40776898fc72ac3767f775787e60577442301f939cb92"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-STEM-01.png",
+      "size_bytes": 2261,
+      "sha256": "521606611a04a7e277c1e33a554bfd85d36d0f178d280f4504d250f5e70d4cea"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q004-STEM-02.png",
+      "size_bytes": 2864,
+      "sha256": "fcd8cd6e77fb88a676c31ffd98f1360a4cdbb42cdc309781421d97a878eb0e2a"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q005-STEM-01.png",
+      "size_bytes": 13247,
+      "sha256": "9ad3950727826ad10d680f01b857f43919c153be832b9ec39f4fff5a95eb81c5"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q007-STEM-01.png",
+      "size_bytes": 12459,
+      "sha256": "7582cc8add23bb46fcf2359f9fecb056443764ade3b3d70c87eea032ffa681fd"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-1.png",
+      "size_bytes": 4109,
+      "sha256": "c02c9669bfce5b528508bde61997664e3ac8dc836fc7b38265bab06103a5d26b"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-2.png",
+      "size_bytes": 4495,
+      "sha256": "daaddb713195fc89e1be52d1355ed3406b4929be7c77effe4f230cc8d9a65ea4"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-3.png",
+      "size_bytes": 7606,
+      "sha256": "8da5674e0dc5c57ccc6a628135e8345027bc804e8b306223db4d3f7ce376e84c"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-4.png",
+      "size_bytes": 5902,
+      "sha256": "5690e7f5bddd32f58a597d2997cd12c1da4ec41757460c15e6181d710080584d"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q012-STEM-01.png",
+      "size_bytes": 11265,
+      "sha256": "eea6c509d375cf20f61d1530a4d6f283bfde372b1f36c19df182f31b8fbd89cb"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q017-STEM-01.png",
+      "size_bytes": 9544,
+      "sha256": "64fbd3bf6fcae55f1551a4a87759eb46ed4c40e9f9c67c53878adcde81334a1d"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-1.png",
+      "size_bytes": 13209,
+      "sha256": "a6bd947976a6b033af3e15cd50265e35fe674c7b11e8755ae04f3c93d0805dfc"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-2.png",
+      "size_bytes": 7733,
+      "sha256": "3bb488faf66a21c9369876e974925f3ab358144b7d6a2d47e122899fa3840b34"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-3.png",
+      "size_bytes": 9157,
+      "sha256": "e807d0515ae71015ee348bc0f2fe0fbff45a5943e3b1ea5604b4725e1f7dff56"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-4.png",
+      "size_bytes": 7928,
+      "sha256": "4431f49d55ab3667115dd030e4f2899414c08b43eb4fae9b7413335f555f0db5"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-FIG-Q112-STEM-01.png",
+      "size_bytes": 8071,
+      "sha256": "e63940da201b3199a1dd07b1dc7bcad661f8ac0bc47118ee593fff09f891a577"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-REF-001.png",
+      "size_bytes": 299170,
+      "sha256": "6884f43d1d4e3a9d03ef84da74ab755ba96dffcef8c80ccf4edcc774c70f655b"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-REF-002.png",
+      "size_bytes": 342105,
+      "sha256": "eb15609632df04209b709f90c33c3a4673b65e15b5c3382f85a9fb32cc8958fa"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-REF-003.png",
+      "size_bytes": 315577,
+      "sha256": "83ba2c9ad7a3f1899fec41b00db5209ee6ed9038a6023219442303b6d7969b30"
+    },
+    {
+      "path": "public/assets/CSIR-MS-2011-JUNE-REF-004.png",
+      "size_bytes": 348268,
+      "sha256": "a9def180c53c52211a7090b943d0923d9c677ea8119219dc941cd1f6df2a2e20"
+    },
+    {
+      "path": "public/data/CSIR-MS-2011-JUNE-MASTER.json",
+      "size_bytes": 678464,
+      "sha256": "5c6885695b52f9dd7430546faa02542c2f24d0d07240a6b4fc6d99c9527d6938"
+    },
+    {
+      "path": "scripts/check-data.mjs",
+      "size_bytes": 3583,
+      "sha256": "0b42d7ebfcd2bb9c8c603f7fd049d6226dc89c5285bef613887867e1508dcd87"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-EXAM-PREVIEW.html",
+      "size_bytes": 397655,
+      "sha256": "6b71ecb0711f7b89ed3bc87cfa0500772b3ad59d2133d45332c19b7c5c0bd443"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-HUMAN-REVIEW.xlsx",
+      "size_bytes": 116525,
+      "sha256": "49a5bc3c8a8e39d9af848c2cb1f0afc9ce3139351efae207cef125f76a790e67"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-IMPORT-GUIDE.md",
+      "size_bytes": 6424,
+      "sha256": "c6b2ac7e4c7f0f975c91dde0eba6b4135788fb0063bdd0c9917f66f349df849f"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-MASTER.json",
+      "size_bytes": 678464,
+      "sha256": "5c6885695b52f9dd7430546faa02542c2f24d0d07240a6b4fc6d99c9527d6938"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-MASTER.schema.json",
+      "size_bytes": 18321,
+      "sha256": "8dc94545e027be7b1cefe572f58f113098d5d83a109ef36ea0f939c19595075d"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-SCHEMA.sql",
+      "size_bytes": 12318,
+      "sha256": "601ec8207c6f5478e02c4610992b31c296792866dbeab61d5ad71e4fd70da1c7"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-SEED.sql",
+      "size_bytes": 579936,
+      "sha256": "c2bc74100db48556519d0a50fedbeaae6677854fd6c53dd3bd71058391a35b8c"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-VALIDATION.json",
+      "size_bytes": 6524,
+      "sha256": "c08945bd82c24db7490a6d098d949fcc2875e19e7afb4b3da3f8e499fab6cd89"
+    },
+    {
+      "path": "source-package/CSIR-MS-2011-JUNE-VISUAL-ASSETS.zip",
+      "size_bytes": 1459143,
+      "sha256": "f9c68db20d5306d20eaf9d4dd796c897d075d3b7230d30e07bd665a1aed0aaf1"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q003-STEM-01.png",
+      "size_bytes": 19307,
+      "sha256": "ce33dc5382b09fe1c8ad9757239eb220d1f0a66771a34af671cb33e166043333"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-1.png",
+      "size_bytes": 4910,
+      "sha256": "225dd8843ffec8fe1091b4e1b127433b996c417eba07ac487859fd21a356bb4c"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-2.png",
+      "size_bytes": 3001,
+      "sha256": "1bbcb58dfbb4caa431ee095e21db2bc4a4fd581e35c1ad4c9433ae0e3544402d"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-3.png",
+      "size_bytes": 8194,
+      "sha256": "2ff5f3ed3eeb9d260f619b6d034e6f9ee13b4187aaae89211ff019e891beb5ac"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-OPT-4.png",
+      "size_bytes": 3903,
+      "sha256": "9bfd6b1784df171ee8c40776898fc72ac3767f775787e60577442301f939cb92"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-STEM-01.png",
+      "size_bytes": 2261,
+      "sha256": "521606611a04a7e277c1e33a554bfd85d36d0f178d280f4504d250f5e70d4cea"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q004-STEM-02.png",
+      "size_bytes": 2864,
+      "sha256": "fcd8cd6e77fb88a676c31ffd98f1360a4cdbb42cdc309781421d97a878eb0e2a"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q005-STEM-01.png",
+      "size_bytes": 13247,
+      "sha256": "9ad3950727826ad10d680f01b857f43919c153be832b9ec39f4fff5a95eb81c5"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q007-STEM-01.png",
+      "size_bytes": 12459,
+      "sha256": "7582cc8add23bb46fcf2359f9fecb056443764ade3b3d70c87eea032ffa681fd"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-1.png",
+      "size_bytes": 4109,
+      "sha256": "c02c9669bfce5b528508bde61997664e3ac8dc836fc7b38265bab06103a5d26b"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-2.png",
+      "size_bytes": 4495,
+      "sha256": "daaddb713195fc89e1be52d1355ed3406b4929be7c77effe4f230cc8d9a65ea4"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-3.png",
+      "size_bytes": 7606,
+      "sha256": "8da5674e0dc5c57ccc6a628135e8345027bc804e8b306223db4d3f7ce376e84c"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q011-OPT-4.png",
+      "size_bytes": 5902,
+      "sha256": "5690e7f5bddd32f58a597d2997cd12c1da4ec41757460c15e6181d710080584d"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q012-STEM-01.png",
+      "size_bytes": 11265,
+      "sha256": "eea6c509d375cf20f61d1530a4d6f283bfde372b1f36c19df182f31b8fbd89cb"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q017-STEM-01.png",
+      "size_bytes": 9544,
+      "sha256": "64fbd3bf6fcae55f1551a4a87759eb46ed4c40e9f9c67c53878adcde81334a1d"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-1.png",
+      "size_bytes": 13209,
+      "sha256": "a6bd947976a6b033af3e15cd50265e35fe674c7b11e8755ae04f3c93d0805dfc"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-2.png",
+      "size_bytes": 7733,
+      "sha256": "3bb488faf66a21c9369876e974925f3ab358144b7d6a2d47e122899fa3840b34"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-3.png",
+      "size_bytes": 9157,
+      "sha256": "e807d0515ae71015ee348bc0f2fe0fbff45a5943e3b1ea5604b4725e1f7dff56"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q019-OPT-4.png",
+      "size_bytes": 7928,
+      "sha256": "4431f49d55ab3667115dd030e4f2899414c08b43eb4fae9b7413335f555f0db5"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-FIG-Q112-STEM-01.png",
+      "size_bytes": 8071,
+      "sha256": "e63940da201b3199a1dd07b1dc7bcad661f8ac0bc47118ee593fff09f891a577"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-REF-001.png",
+      "size_bytes": 299170,
+      "sha256": "6884f43d1d4e3a9d03ef84da74ab755ba96dffcef8c80ccf4edcc774c70f655b"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-REF-002.png",
+      "size_bytes": 342105,
+      "sha256": "eb15609632df04209b709f90c33c3a4673b65e15b5c3382f85a9fb32cc8958fa"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-REF-003.png",
+      "size_bytes": 315577,
+      "sha256": "83ba2c9ad7a3f1899fec41b00db5209ee6ed9038a6023219442303b6d7969b30"
+    },
+    {
+      "path": "source-package/visual_assets/assets/CSIR-MS-2011-JUNE-REF-004.png",
+      "size_bytes": 348268,
+      "sha256": "a9def180c53c52211a7090b943d0923d9c677ea8119219dc941cd1f6df2a2e20"
+    },
+    {
+      "path": "source-package/visual_assets/manifest.json",
+      "size_bytes": 33952,
+      "sha256": "5c3657d4e67eee42bc11e8cddc47b8b5813b480b2f9720456a0255fe560389d6"
+    },
+    {
+      "path": "src/App.jsx",
+      "size_bytes": 22409,
+      "sha256": "81940eb9f9054dcaf71d8ad6c4dad9ecd19c659d7f2bea4462f03e20ba4f0091"
+    },
+    {
+      "path": "src/components/MathText.jsx",
+      "size_bytes": 1442,
+      "sha256": "7e748efa0036459848e0265dfb480bf2e018eccafb44d807a5f93545a8b42bc1"
+    },
+    {
+      "path": "src/components/QuestionPalette.jsx",
+      "size_bytes": 1222,
+      "sha256": "c1b49c7712dfde6e58353ef08fab7c730ba88870abee9b6be10f7474764992e1"
+    },
+    {
+      "path": "src/components/VisualAsset.jsx",
+      "size_bytes": 617,
+      "sha256": "67465e16b5b79a277499eb8360531b1eb6a1e1f07afe3d4565d797345459b403"
+    },
+    {
+      "path": "src/lib/exam.js",
+      "size_bytes": 3164,
+      "sha256": "0c3a2f0b582a3c40cb6e314ec6431419071472376bc32c1f9e43fdfcbddea226"
+    },
+    {
+      "path": "src/main.jsx",
+      "size_bytes": 276,
+      "sha256": "c491232bc0f04a68dc1739bc52dda3eb7236058aa84d44fd3294755ef2bcba86"
+    },
+    {
+      "path": "src/styles.css",
+      "size_bytes": 20986,
+      "sha256": "dac5684bd8d52e35fc1382ef51ec5c9b2d88223ff09f17abc7bc1f2bf7fe164b"
+    },
+    {
+      "path": "vite.config.js",
+      "size_bytes": 167,
+      "sha256": "0832d885c4ee5e74647a4dda76960b2555bbc6ad83e1735ff2b797bf8c2b19c6"
+    }
+  ]
+}
