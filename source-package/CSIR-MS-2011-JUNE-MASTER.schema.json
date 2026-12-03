@@ -1,0 +1,770 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://csir-net-pyq.local/schemas/CSIR-MS-2011-JUNE-MASTER.schema.json",
+  "title": "CSIR NET Mathematical Sciences June 2011 Master Question Bank Schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_for",
+    "paper",
+    "exam_rules",
+    "source_sets",
+    "source_images",
+    "sections",
+    "visual_assets",
+    "question_visual_asset_links",
+    "questions",
+    "verification_issues",
+    "cross_verification_records",
+    "answer_key",
+    "audit_summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "generated_for": {
+      "type": "string"
+    },
+    "paper": {
+      "type": "object",
+      "required": [
+        "paper_id",
+        "exam_authority",
+        "exam_name",
+        "subject",
+        "year",
+        "session",
+        "shift",
+        "exam_date",
+        "exam_date_status",
+        "original_title",
+        "medium",
+        "duration_minutes",
+        "maximum_marks",
+        "total_questions",
+        "primary_source_image_count",
+        "comparison_source_image_count",
+        "official_answer_key_available",
+        "paper_completeness_status",
+        "human_verified"
+      ],
+      "properties": {
+        "paper_id": {
+          "type": "string"
+        },
+        "exam_authority": {
+          "type": "string"
+        },
+        "exam_name": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2011,
+          "maximum": 2025
+        },
+        "session": {
+          "type": "string",
+          "enum": [
+            "June",
+            "December"
+          ]
+        },
+        "shift": {
+          "type": "string"
+        },
+        "exam_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exam_date_status": {
+          "type": "string"
+        },
+        "original_title": {
+          "type": "string"
+        },
+        "medium": {
+          "type": "string"
+        },
+        "duration_minutes": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "maximum_marks": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "total_questions": {
+          "type": "integer",
+          "const": 120
+        },
+        "primary_source_image_count": {
+          "type": "integer",
+          "const": 22
+        },
+        "comparison_source_image_count": {
+          "type": "integer",
+          "const": 23
+        },
+        "official_answer_key_available": {
+          "type": "boolean",
+          "const": false
+        },
+        "paper_completeness_status": {
+          "type": "string"
+        },
+        "human_verified": {
+          "type": "boolean",
+          "const": false
+        }
+      }
+    },
+    "exam_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "rule_id",
+          "paper_id",
+          "rule_category",
+          "rule_text",
+          "structured_value",
+          "source_image",
+          "verified_from_primary"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "rule_category": {
+            "type": "string"
+          },
+          "rule_text": {
+            "type": "string"
+          },
+          "structured_value": {
+            "type": "object"
+          },
+          "source_image": {
+            "type": "string"
+          },
+          "verified_from_primary": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "source_sets": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_set_id",
+          "paper_id",
+          "role",
+          "title",
+          "total_images",
+          "filename_pattern",
+          "is_authoritative",
+          "notes"
+        ],
+        "properties": {
+          "source_set_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "PRIMARY_AUTHORITATIVE",
+              "SECONDARY_CROSS_VERIFICATION"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "total_images": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "filename_pattern": {
+            "type": "string"
+          },
+          "is_authoritative": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "source_images": {
+      "type": "array",
+      "minItems": 45,
+      "maxItems": 45,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_image_id",
+          "paper_id",
+          "source_set_id",
+          "source_role",
+          "original_filename",
+          "upload_sequence_number",
+          "printed_page_number",
+          "content_type",
+          "questions_present",
+          "figures_or_tables_present",
+          "readability",
+          "width_px",
+          "height_px",
+          "file_size_bytes",
+          "sha256"
+        ],
+        "properties": {
+          "source_image_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "source_set_id": {
+            "type": "string"
+          },
+          "source_role": {
+            "type": "string",
+            "enum": [
+              "PRIMARY_AUTHORITATIVE",
+              "SECONDARY_CROSS_VERIFICATION"
+            ]
+          },
+          "original_filename": {
+            "type": "string"
+          },
+          "upload_sequence_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "printed_page_number": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "content_type": {
+            "type": "string"
+          },
+          "questions_present": {
+            "type": "boolean"
+          },
+          "question_range": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "figures_or_tables_present": {
+            "type": "boolean"
+          },
+          "readability": {
+            "type": "string"
+          },
+          "cropping_or_watermark_issues": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "width_px": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height_px": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "file_size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "section_id",
+          "paper_id",
+          "section_code",
+          "subsection_code",
+          "display_name",
+          "section_order",
+          "question_type",
+          "question_count",
+          "marks_correct",
+          "negative_marks",
+          "question_order_start",
+          "question_order_end"
+        ],
+        "properties": {
+          "section_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "section_code": {
+            "type": "string"
+          },
+          "subsection_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "section_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "question_type": {
+            "type": "string",
+            "enum": [
+              "MCQ_SINGLE",
+              "MCQ_MULTIPLE"
+            ]
+          },
+          "question_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "max_attemptable": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "marks_correct": {
+            "type": "number"
+          },
+          "negative_marks": {
+            "type": "number"
+          },
+          "question_order_start": {
+            "type": "integer"
+          },
+          "question_order_end": {
+            "type": "integer"
+          },
+          "source_image_header": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "visual_assets": {
+      "type": "array",
+      "minItems": 24,
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "filename",
+          "relative_path",
+          "paper_id",
+          "question_id",
+          "asset_role",
+          "option_label",
+          "primary_source_filename",
+          "upload_sequence_number",
+          "printed_page_number",
+          "visual_region",
+          "normalized_bbox",
+          "pixel_bbox",
+          "crop_dimensions_px",
+          "file_size_bytes",
+          "mime_type",
+          "sha256",
+          "purpose",
+          "extraction_status",
+          "human_verified",
+          "quality_flags"
+        ],
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "relative_path": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "question_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "asset_role": {
+            "type": "string"
+          },
+          "option_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "primary_source_filename": {
+            "type": "string"
+          },
+          "upload_sequence_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 22
+          },
+          "printed_page_number": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "visual_region": {
+            "type": "string"
+          },
+          "normalized_bbox": {
+            "type": "object",
+            "required": [
+              "x_min",
+              "y_min",
+              "x_max",
+              "y_max"
+            ],
+            "properties": {
+              "x_min": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y_min": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "x_max": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y_max": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "pixel_bbox": {
+            "type": "object"
+          },
+          "crop_dimensions_px": {
+            "type": "object"
+          },
+          "file_size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "mime_type": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "extraction_status": {
+            "type": "string",
+            "enum": [
+              "EXTRACTED_AI_CHECKED_NEEDS_HUMAN",
+              "EXTRACTED_NEEDS_REVIEW",
+              "UNAVAILABLE"
+            ]
+          },
+          "human_verified": {
+            "type": "boolean",
+            "const": false
+          },
+          "quality_flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "question_visual_asset_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "link_id",
+          "question_id",
+          "asset_id",
+          "asset_role",
+          "option_label",
+          "display_order",
+          "relative_path",
+          "primary_source_filename",
+          "normalized_bbox",
+          "extraction_status"
+        ]
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 120,
+      "maxItems": 120,
+      "items": {
+        "type": "object",
+        "required": [
+          "question_id",
+          "paper_id",
+          "exam_name",
+          "subject",
+          "year",
+          "session",
+          "shift",
+          "section_id",
+          "section",
+          "subsection",
+          "printed_question_number",
+          "question_order",
+          "question_type",
+          "question_text",
+          "options",
+          "figure_required",
+          "visual_assets",
+          "primary_source_filenames",
+          "primary_upload_sequence_numbers",
+          "printed_page_numbers",
+          "comparison_source_filenames",
+          "transcription_uncertainties",
+          "verification_issue_ids",
+          "ai_verification_status",
+          "cross_verification_status",
+          "discrepancy_history",
+          "human_verification_status",
+          "human_verified",
+          "official_answer_status"
+        ],
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^CSIR-MS-2011-JUNE-SHIFT-UNKNOWN-Q[0-9]{3}$"
+          },
+          "paper_id": {
+            "type": "string",
+            "const": "CSIR-MS-2011-JUNE"
+          },
+          "year": {
+            "type": "integer",
+            "const": 2011
+          },
+          "session": {
+            "type": "string",
+            "const": "June"
+          },
+          "shift": {
+            "type": "string",
+            "const": "unknown"
+          },
+          "printed_question_number": {
+            "type": "string"
+          },
+          "question_order": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120
+          },
+          "question_type": {
+            "type": "string",
+            "enum": [
+              "MCQ_SINGLE",
+              "MCQ_MULTIPLE"
+            ]
+          },
+          "question_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "options": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "required": [
+                "option_id",
+                "question_id",
+                "option_order",
+                "label",
+                "text",
+                "visual_asset_id",
+                "is_correct"
+              ],
+              "properties": {
+                "option_id": {
+                  "type": "string"
+                },
+                "question_id": {
+                  "type": "string"
+                },
+                "option_order": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "label": {
+                  "type": "string",
+                  "enum": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                  ]
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "visual_asset_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "is_correct": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          "human_verified": {
+            "type": "boolean",
+            "const": false
+          },
+          "human_verification_status": {
+            "type": "string",
+            "const": "PENDING_HUMAN_VERIFICATION"
+          },
+          "official_answer_status": {
+            "type": "string",
+            "const": "UNAVAILABLE"
+          }
+        }
+      }
+    },
+    "verification_issues": {
+      "type": "array",
+      "minItems": 24,
+      "items": {
+        "type": "object",
+        "required": [
+          "issue_id",
+          "paper_id",
+          "question_id",
+          "scope",
+          "primary_source_image",
+          "printed_page_number",
+          "field_with_problem",
+          "observed_problem",
+          "first_transcription",
+          "second_visual_reading",
+          "resolution_status",
+          "human_action_required",
+          "human_verified"
+        ]
+      }
+    },
+    "cross_verification_records": {
+      "type": "array",
+      "minItems": 120,
+      "maxItems": 120,
+      "items": {
+        "type": "object",
+        "required": [
+          "cross_verification_id",
+          "paper_id",
+          "question_id",
+          "printed_question_number",
+          "primary_source_filenames",
+          "comparison_source_filenames",
+          "cross_verification_status",
+          "primary_source_preserved"
+        ]
+      }
+    },
+    "answer_key": {
+      "type": "object",
+      "required": [
+        "paper_id",
+        "status",
+        "official_source",
+        "entries"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "const": "UNAVAILABLE"
+        },
+        "official_source": {
+          "type": "null"
+        },
+        "entries": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "audit_summary": {
+      "type": "object"
+    }
+  }
+}

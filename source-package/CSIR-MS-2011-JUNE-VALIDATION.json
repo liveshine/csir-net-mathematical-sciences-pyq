@@ -1,0 +1,214 @@
+{
+  "paper_id": "CSIR-MS-2011-JUNE",
+  "validation_status": "ALL_CHECKS_PASSED_NEEDS_HUMAN_REVIEW",
+  "human_verified": false,
+  "official_answer_key_available": false,
+  "total_checks_run": 10,
+  "checks_passed": 10,
+  "checks_failed": 0,
+  "deliverables": [
+    {
+      "filename": "CSIR-MS-2011-JUNE-MASTER.json",
+      "status": "CREATED",
+      "file_size_bytes": 678464,
+      "sha256": "5c6885695b52f9dd7430546faa02542c2f24d0d07240a6b4fc6d99c9527d6938",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-MASTER.schema.json",
+      "status": "CREATED",
+      "file_size_bytes": 18321,
+      "sha256": "8dc94545e027be7b1cefe572f58f113098d5d83a109ef36ea0f939c19595075d",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-SCHEMA.sql",
+      "status": "CREATED",
+      "file_size_bytes": 12318,
+      "sha256": "601ec8207c6f5478e02c4610992b31c296792866dbeab61d5ad71e4fd70da1c7",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-SEED.sql",
+      "status": "CREATED",
+      "file_size_bytes": 579936,
+      "sha256": "c2bc74100db48556519d0a50fedbeaae6677854fd6c53dd3bd71058391a35b8c",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-VISUAL-ASSETS.zip",
+      "status": "CREATED",
+      "file_size_bytes": 1459143,
+      "sha256": "f9c68db20d5306d20eaf9d4dd796c897d075d3b7230d30e07bd665a1aed0aaf1",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-HUMAN-REVIEW.xlsx",
+      "status": "CREATED",
+      "file_size_bytes": 116525,
+      "sha256": "49a5bc3c8a8e39d9af848c2cb1f0afc9ce3139351efae207cef125f76a790e67",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-EXAM-PREVIEW.html",
+      "status": "CREATED",
+      "file_size_bytes": 397655,
+      "sha256": "6b71ecb0711f7b89ed3bc87cfa0500772b3ad59d2133d45332c19b7c5c0bd443",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-IMPORT-GUIDE.md",
+      "status": "CREATED",
+      "file_size_bytes": 6424,
+      "sha256": "c6b2ac7e4c7f0f975c91dde0eba6b4135788fb0063bdd0c9917f66f349df849f",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-VALIDATION.json",
+      "status": "CREATED",
+      "reason_if_unavailable": null
+    },
+    {
+      "filename": "CSIR-MS-2011-JUNE-COMPLETE-PACKAGE.zip",
+      "status": "CREATED",
+      "reason_if_unavailable": null
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "VAL-01",
+      "name": "master_json_schema_validation",
+      "status": "PASS",
+      "details": "CSIR-MS-2011-JUNE-MASTER.json validates cleanly against CSIR-MS-2011-JUNE-MASTER.schema.json (Draft 2020-12)."
+    },
+    {
+      "check_id": "VAL-02",
+      "name": "question_count_uniqueness_and_order",
+      "status": "PASS",
+      "details": {
+        "question_count": 120,
+        "unique_question_ids": 120,
+        "orders_1_to_120_exact": true,
+        "printed_numbers_1_to_120_exact": true
+      }
+    },
+    {
+      "check_id": "VAL-03",
+      "name": "primary_text_and_option_preservation",
+      "status": "PASS",
+      "details": {
+        "total_options": 480,
+        "question_text_mismatches_vs_primary": [],
+        "option_mismatches_vs_primary": [],
+        "q112_opt4_preserved_as_dot05": true,
+        "q120_opts_preserved_verbatim": true
+      }
+    },
+    {
+      "check_id": "VAL-04",
+      "name": "visual_asset_extraction_and_resolution",
+      "status": "PASS",
+      "details": {
+        "total_visual_assets": 24,
+        "question_and_option_links": 20,
+        "missing_assets_in_zip": [],
+        "corrupt_or_hash_mismatch_pngs": [],
+        "broken_question_links": [],
+        "broken_option_links": [],
+        "assets_flagged_extracted_needs_review": [
+          "CSIR-MS-2011-JUNE-FIG-Q004-STEM-02",
+          "CSIR-MS-2011-JUNE-FIG-Q004-OPT-1",
+          "CSIR-MS-2011-JUNE-FIG-Q004-OPT-2",
+          "CSIR-MS-2011-JUNE-FIG-Q004-OPT-4",
+          "CSIR-MS-2011-JUNE-FIG-Q019-OPT-1",
+          "CSIR-MS-2011-JUNE-FIG-Q019-OPT-3"
+        ]
+      }
+    },
+    {
+      "check_id": "VAL-05",
+      "name": "primary_and_comparison_filename_separation",
+      "status": "PASS",
+      "details": {
+        "primary_images_exact_22": true,
+        "comparison_images_exact_23": true,
+        "filename_overlap": [],
+        "misassigned_question_filenames": []
+      }
+    },
+    {
+      "check_id": "VAL-06",
+      "name": "latex_delimiter_and_brace_validity",
+      "status": "PASS",
+      "details": {
+        "latex_issues_found": []
+      }
+    },
+    {
+      "check_id": "VAL-07",
+      "name": "sql_non_destructive_and_master_parity",
+      "status": "PASS",
+      "details": {
+        "destructive_sql_commands_found": [],
+        "sql_table_counts": {
+          "papers": 1,
+          "exam_rules": 5,
+          "source_sets": 2,
+          "source_images": 45,
+          "sections": 6,
+          "visual_assets": 24,
+          "questions": 120,
+          "options": 480,
+          "question_visual_assets": 20,
+          "verification_issues": 24,
+          "cross_verification_records": 120
+        },
+        "matches_master_json_counts": true
+      }
+    },
+    {
+      "check_id": "VAL-08",
+      "name": "no_fabricated_key_or_human_verification_claim",
+      "status": "PASS",
+      "details": {
+        "official_answer_key_absent_and_marked_unavailable": true,
+        "zero_human_verified_claims": true,
+        "unresolved_verification_issues_documented": 24
+      }
+    },
+    {
+      "check_id": "VAL-09",
+      "name": "human_review_workbook_integrity",
+      "status": "PASS",
+      "details": {
+        "sheets_present": [
+          "Overview",
+          "All 120 Questions",
+          "All Options",
+          "Visual Assets",
+          "Verification Issues",
+          "Cross-Verification",
+          "Exam Rules",
+          "Human Review Checklist"
+        ],
+        "questions_rows_excl_header": 120,
+        "options_rows_excl_header": 480,
+        "visual_assets_rows_excl_header": 24,
+        "issues_rows_excl_header": 24,
+        "cross_ver_rows_excl_header": 120
+      }
+    },
+    {
+      "check_id": "VAL-10",
+      "name": "html_exam_preview_integrity",
+      "status": "PASS",
+      "details": {
+        "file_size_bytes": 397655,
+        "embedded_png_assets": 20,
+        "contains_q001_and_q120": true,
+        "official_timer_verified_3_hours": true,
+        "no_fabricated_scoring": true
+      }
+    }
+  ]
+}
