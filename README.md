@@ -1,1 +1,0 @@
-# csir-net-mathematical-sciences-pyq
