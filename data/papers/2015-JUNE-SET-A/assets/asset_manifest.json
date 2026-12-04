@@ -1,0 +1,105 @@
+{
+  "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+  "total_visual_assets_extracted": 4,
+  "shared_across_languages": [
+    "en",
+    "hi"
+  ],
+  "assets": [
+    {
+      "asset_filename": "2015-JUNE-A-Q003-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q003",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(2).jpg",
+      "printed_page_number": 3,
+      "crop_box_px": [
+        430,
+        116,
+        620,
+        291
+      ],
+      "dimensions_px": [
+        190,
+        175
+      ],
+      "short_description": "Circle with horizontal diameter AB and perpendicular chord CD intersecting AB at point P (language-neutral labels A, B, C, D, P).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q004-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q004",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(2).jpg",
+      "printed_page_number": 3,
+      "also_printed_on": "mathA_June2015(3).jpg (printed page 4, identical language-neutral labels)",
+      "crop_box_px": [
+        432,
+        661,
+        622,
+        833
+      ],
+      "dimensions_px": [
+        190,
+        172
+      ],
+      "short_description": "Geometric figure showing intersecting line segments forming exterior angles marked 130, 130, 130 and interior angle marked x (language-neutral labels).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q013-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q013",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(4).jpg",
+      "printed_page_number": 5,
+      "also_printed_on": "mathA_June2015(5).jpg (printed page 6, identical language-neutral labels)",
+      "crop_box_px": [
+        435,
+        572,
+        632,
+        736
+      ],
+      "dimensions_px": [
+        197,
+        164
+      ],
+      "short_description": "Circular ring with diametrically opposite points A and B and directional crawling arrows pointing upward along the upper semicircle towards each other (language-neutral labels A, B).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q014-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q014",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(5).jpg",
+      "printed_page_number": 6,
+      "language_label_note": "Both English and Hindi questions on printed page 6 print identical English axis and curve labels ('Medals Won', 'Year', 'Total', 'Gold'). Extracted from the larger left-column figure.",
+      "crop_box_px": [
+        109,
+        388,
+        324,
+        616
+      ],
+      "dimensions_px": [
+        215,
+        228
+      ],
+      "short_description": "Dual line graph plotting 'Medals Won' (0-110) against 'Year' (1990-2014) with solid 'Total' curve (32, 24, 25, 69, 58, 101, 64) and dashed 'Gold' curve (13, 6, 7, 22, 18, 38, 14).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    }
+  ]
+}
