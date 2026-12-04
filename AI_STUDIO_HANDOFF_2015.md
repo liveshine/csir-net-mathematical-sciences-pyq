@@ -26,22 +26,17 @@ Read first: `README.md`, `GEMINI.md`, `GEMINI_HANDOFF_PROMPT.md`, `docs/ARCHITEC
 
 ## June 2015 Set A — user-supplied data
 
-The user supplied a separate ZIP named `CSIR-NET-AI-STUDIO-HANDOFF.zip`. Attach this ZIP to this AI Studio session. It contains:
-- Extracted files under `2015_JUNE_SET_A/source_package/`.
-- Exact copies of the three original uploads under `2015_JUNE_SET_A/original_uploads/`.
-- Repository review, 2015 data review, README_FIRST and this prompt.
+The user has the prepared handoff package locally, but Google AI Studio does not accept ZIP upload. **Do not ask the user to attach a ZIP to AI Studio.**
 
-The original uploads are:
-1. `CSIR-MS-2015-JUNE-SET-A-COMPLETE-PACKAGE.zip`
-2. `CSIR-MS-2015-JUNE-SET-A-VISUAL-ASSETS.zip`
-3. `CSIR-MS-2015-JUNE-SET-A-HUMAN-REVIEW.xlsx`
+The GitHub repository currently contains only `data/papers/2015-JUNE-SET-A/README.md`; the actual 2015 source package files have NOT yet been uploaded to GitHub. The available GitHub editing connection in this workflow can commit UTF-8 text files but cannot transfer the local uploaded ZIP/XLSX/PNG binary bytes into GitHub. Do not pretend the 2015 files are present.
 
-**They are not yet committed as binary files in this GitHub repository.** Import them from the attached handoff ZIP into:
+The user must first extract `CSIR-MS-2015-JUNE-SET-A-COMPLETE-PACKAGE.zip` on Android and upload its extracted files to GitHub under:
 `data/papers/2015-JUNE-SET-A/source-package/`
-and preserve exact originals under:
-`data/papers/2015-JUNE-SET-A/original-uploads/`.
 
-Preserve file names and originals byte-for-byte. Do not assume the files already exist in GitHub.
+The separate human-review workbook should be placed in that same folder. The four PNGs should be placed under:
+`data/papers/2015-JUNE-SET-A/assets/`
+
+Do not upload ZIPs to AI Studio. Once the extracted files and PNGs are present in the GitHub repository, AI Studio can read them directly through the connected repository. Check for required files before implementation; if any are missing, list the exact missing paths and stop rather than guessing.
 
 The source package includes English/Hindi JSON (120 each), separate answer-key JSON (120 entries), answer-key review JSON, JSON Schema, SQL schema/seed, source manifest, validation report, human-review workbook, import guide, four PNG crops (Q003, Q004, Q013, Q014), and batch-level data/reviews/manifests/asset archives.
 
