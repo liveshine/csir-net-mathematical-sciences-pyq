@@ -1,0 +1,1884 @@
+{
+  "metadata": {
+    "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+    "database_language": "hi",
+    "exam_session": "June 2015",
+    "subject": "Mathematical Sciences",
+    "paper_set": "A",
+    "batch_number": 1,
+    "total_batches_planned": 3,
+    "paper_complete": false,
+    "counts": {
+      "source_images_processed": 10,
+      "printed_pages_identified": 9,
+      "unnumbered_pages_identified": 1,
+      "total_questions": 40,
+      "complete_questions": 40,
+      "incomplete_questions": 0,
+      "questions_with_diagrams": 0,
+      "visual_assets_extracted": 0,
+      "unresolved_review_issues": 9
+    }
+  },
+  "examination_instructions": {
+    "source_image": "mathA_June2015.jpg",
+    "printed_page_number": null,
+    "booklet_metadata": {
+      "subject_code": "4",
+      "booklet_code": "A",
+      "serial_number": "3607",
+      "exam_title_printed": "2015 (I) गणित विज्ञान प्रश्न पत्र",
+      "medium_box_indicator": "H",
+      "duration_printed": "3:00 घंटे",
+      "max_marks_printed": "200 अंक"
+    },
+    "numerical_rules": {
+      "total_duration_minutes": 180,
+      "maximum_marks": 200,
+      "number_of_sections": 3,
+      "total_questions_stated_on_cover": 120,
+      "sections": [
+        {
+          "section_label": "भाग 'A'",
+          "question_count_stated": 20,
+          "max_attemptable": 15,
+          "marks_per_correct": 2,
+          "negative_marking_per_wrong": 0.5,
+          "question_type": "single_correct_mcq",
+          "options_per_question_stated": 4,
+          "partial_credit": false
+        },
+        {
+          "section_label": "भाग 'B'",
+          "question_count_stated": 40,
+          "max_attemptable": 25,
+          "marks_per_correct": 3,
+          "negative_marking_per_wrong": 0.75,
+          "question_type": "single_correct_mcq",
+          "options_per_question_stated": 4,
+          "partial_credit": false
+        },
+        {
+          "section_label": "भाग 'C'",
+          "question_count_stated": 60,
+          "max_attemptable": 20,
+          "marks_per_correct": 4.75,
+          "negative_marking_per_wrong": 0,
+          "question_type": "one_or_more_correct_mcq",
+          "options_per_question_stated": 4,
+          "partial_credit": false
+        }
+      ],
+      "special_conditions": [
+        "If more than the prescribed maximum number of questions are answered, only the first 15 in Part A, first 25 in Part B, and first 20 in Part C will be evaluated.",
+        "Black ball pen required to darken OMR circles.",
+        "Calculators are not permitted.",
+        "In case of any discrepancy in the Hindi medium/version of a question, the English version shall be authoritative (Instruction 11).",
+        "Only candidates staying for the full duration of the examination are permitted to take the test booklet."
+      ]
+    },
+    "verbatim_instructions_hi": [
+      "1. आपने हिन्दी को माध्यम चुना है । इस परीक्षा पुस्तिका में एक सौ बीस (20 भाग 'A' में + 40 भाग 'B' + 60 भाग 'C' में ) बहुल विकल्प प्रश्न (MCQ)दिए गए हैं । आपको भाग 'A' में से अधिकतम 15 और भाग 'B' में 25 प्रश्नों तथा भाग 'C' में से 20 प्रश्नों के उत्तर देने हैं । यदि निर्धारित से अधिक प्रश्नों के उत्तर दिए गए तब केवल पहले भाग 'A' से 15, भाग 'B' से 25 तथा भाग 'C' से 20 उत्तरों की जांच की जाएगी ।",
+      "2. ओ.एम.आर. उत्तर पत्रक अलग से दिया गया है । अपना रोल नम्बर और केन्द्र का नाम लिखने से पहले यह जांच लीजिए कि पुस्तिका में पृष्ठ पूरे और सही हैं तथा कहीं से कटे-फटे नहीं हैं । यदि ऐसा है तो आप इन्विजिलेटर से उसी कोड की पुस्तिका बदलने का निवेदन कर सकते हैं । इसी तरह से ओ.एम.आर. उत्तर पत्रक को भी जांच लें । इस पुस्तिका में रफ काम करने के लिए अतिरिक्त पन्ने संलग्न हैं ।",
+      "3. ओ.एम.आर. उत्तर पत्रक के पृष्ठ 1 में दिए गए स्थान पर अपना रोल नम्बर, नाम तथा इस परीक्षा पुस्तिका का क्रमांक लिखिए, साथ ही अपना हस्ताक्षर भी अवश्य करें ।",
+      "4. आप अपनी ओ.एम.आर. उत्तर पत्रक में रोल नंबर, विषय कोड, पुस्तिका कोड और केन्द्र कोड से संबंधित समुचित वृत्तों को काले बॉल पेन से अवश्य काला करें। यह एक मात्र परीक्षार्थी की जिम्मेदारी है कि वह ओ.एम.आर. उत्तर पत्रक में दिए गए निर्देशों का पूरी सावधानी से पालन करें, ऐसा न करने पर कम्प्यूटर विवरणों का सही तरीके से अकुटित नहीं कर पाएगा, जिससे अंततः आपको हानि, जिससे आपकी ओ.एम.आर. उत्तर पत्रक की अस्वीकृति भी शामिल, हो सकती है ।",
+      "5. भाग 'A' में प्रत्येक प्रश्न 2 अंक , भाग 'B' में प्रत्येक प्रश्न के 3 अंक तथा भाग 'C' में प्रत्येक प्रश्न 4.75 अंक का है । प्रत्येक गलत उत्तर का ऋणात्मक मूल्यांकन भाग 'A' में @ 0.5 अंक तथा भाग 'B' में @ 0.75 अंक से किया जाएगा । भाग 'C' के उत्तरों के लिए ऋणात्मक मूल्यांकन नहीं है ।",
+      "6. भाग 'A' तथा भाग 'B' के प्रत्येक प्रश्न के नीचे चार विकल्प दिए गए हैं । इनमें से केवल एक विकल्प ही \"सही\" अथवा \"सर्वोत्तम हल\" है । आपको प्रत्येक प्रश्न का सही अथवा सर्वोत्तम हल ढूंढना है । भाग 'C' में प्रत्येक प्रश्न का \"एक\" या \"एक से अधिक\" विकल्प सही हो सकते हैं । भाग 'C' में प्रत्येक प्रश्न के सभी विकल्पों का सही चयन करने पर ही क्रेडिट प्राप्त होगा । सब सही विकल्पों का चयन नहीं करने पर कोई आंशिक क्रेडिट नहीं दिया जाएगा ।",
+      "7. नकल करते हुए या अनुचित तरीकों का प्रयोग करते हुए पाए जाने वाले परीक्षार्थियों का इस और अन्य भावी परीक्षाओं के लिए अयोग्य ठहराया जा सकता है ।",
+      "8. परीक्षार्थी को उत्तर या रफ पन्नों के अतिरिक्त कहीं और कुछ भी नहीं लिखना चाहिए ।",
+      "9. केलकुलेटर का उपयोग करने की अनुमति नहीं है ।",
+      "10. परीक्षा समाप्ति पर छिद्र बिन्दु चिन्हित स्थान से OMR उत्तर पत्रक को विभाजित करें। इन्विजिलेटर को मूल OMR उत्तर पत्रक सौंपने के पश्चात आप इसकी कॉर्बनलैस प्रतिलिपि ले जा सकते हैं।",
+      "11. हिन्दी माध्यम/संस्करण के प्रश्न में विसंगति होने/पाये जाने पर अंग्रेजी संस्करण प्रमाणिक होगा ।",
+      "12. केवल परीक्षा की पूरी अवधि तक बैठने वाले परीक्षार्थी को ही परीक्षा पुस्तिका साथ ले जाने की अनुमति दी जाएगी ।"
+    ],
+    "english_instruction_page_available_in_batch": false
+  },
+  "questions": [
+    {
+      "id": "2015-JUNE-A-Q035",
+      "language": "hi",
+      "original_question_number": 35,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "मानें कि $D$ टूपिल्स् $(w_1, \\ldots, w_{10})$ का एक समुच्चय है, जहां $w_i \\in \\{1, 2, 3\\}$, $1 \\le i \\le 10$ तथा $w_i + w_{i+1}$ हर $i$, $1 \\le i \\le 9$ के लिए एक सम संख्या है। तो $D$ में अवयवों की संख्या है",
+      "options": [
+        {
+          "label": "1",
+          "text": "$2^{11} + 1.$"
+        },
+        {
+          "label": "2",
+          "text": "$2^{10} + 1.$"
+        },
+        {
+          "label": "3",
+          "text": "$3^{10} + 1.$"
+        },
+        {
+          "label": "4",
+          "text": "$3^{11} + 1.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q036",
+      "language": "hi",
+      "original_question_number": 36,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "समुच्चय $\\{z \\in \\mathbb{C} \\mid z^{60} = -1,\\; z^k \\ne -1 \\text{ सभी } 0 < k < 60 \\text{ के लिए}\\}$ के कितने अवयव हैं?",
+      "options": [
+        {
+          "label": "1",
+          "text": "24."
+        },
+        {
+          "label": "2",
+          "text": "30."
+        },
+        {
+          "label": "3",
+          "text": "32."
+        },
+        {
+          "label": "4",
+          "text": "45."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q037",
+      "language": "hi",
+      "original_question_number": 37,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "तुल्याकारिता तक, कोटि 108 के आबेली समूहों की संख्या है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "12."
+        },
+        {
+          "label": "2",
+          "text": "9."
+        },
+        {
+          "label": "3",
+          "text": "6."
+        },
+        {
+          "label": "4",
+          "text": "5."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q038",
+      "language": "hi",
+      "original_question_number": 38,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "मानें कि $R$, वलय $\\mathbb{Z}[x]/((x^2 + x + 1)(x^3 + x + 1))$ है तथा $R$ में $2$ से जनित गुणजावली $I$ है। वलय $R$ की गणनसांख्यिकी क्या है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "27."
+        },
+        {
+          "label": "2",
+          "text": "32."
+        },
+        {
+          "label": "3",
+          "text": "64."
+        },
+        {
+          "label": "4",
+          "text": "अनंत"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-001",
+        "REV-B1-002"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q039",
+      "language": "hi",
+      "original_question_number": 39,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "गणनसांख्यिकी $2^{100}$ युक्त एक क्षेत्र के उपक्षेत्रों की संख्या है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "2."
+        },
+        {
+          "label": "2",
+          "text": "4."
+        },
+        {
+          "label": "3",
+          "text": "9."
+        },
+        {
+          "label": "4",
+          "text": "100."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q040",
+      "language": "hi",
+      "original_question_number": 40,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": null,
+      "question_text": "मानें कि, हर $n \\ge 1$ के लिए, $\\mathbb{R}^2$ पर $C_n$ एक विवृत चक्रिका है, जिसका केन्द्र बिन्दु $(n, 0)$ तथा त्रिज्या $n$ के समान है। तो $C = \\bigcup_{n \\ge 1} C_n$ का अर्थ है",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\{(x, y) \\in \\mathbb{R}^2 : x > 0 \\text{ तथा } |y| < x\\}.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\{(x, y) \\in \\mathbb{R}^2 : x > 0 \\text{ तथा } |y| < 2x\\}.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\{(x, y) \\in \\mathbb{R}^2 : x > 0 \\text{ तथा } |y| < 3x\\}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\{(x, y) \\in \\mathbb{R}^2 : x > 0\\}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q041",
+      "language": "hi",
+      "original_question_number": 41,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "मानें कि $a, b \\in \\mathbb{R}$ ताकि $a^2 + b^2 \\ne 0$. तो कौशी समस्या $a\\frac{\\partial u}{\\partial x} + b\\frac{\\partial u}{\\partial y} = 1$; $x, y \\in \\mathbb{R}$, $u(x, y) = x$, $ax + by = 1$ पर, का",
+      "options": [
+        {
+          "label": "1",
+          "text": "एक से अधिक हल हैं यदि $a$ या $b$ शून्य है।"
+        },
+        {
+          "label": "2",
+          "text": "कोई हल नहीं है।"
+        },
+        {
+          "label": "3",
+          "text": "एक अद्वितीय हल है।"
+        },
+        {
+          "label": "4",
+          "text": "अनंततः कई हल हैं।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(10).jpg"
+      ],
+      "printed_page_numbers": [
+        11
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q042",
+      "language": "hi",
+      "original_question_number": 42,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "मानें कि $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = a_0 + a_1 x + a_2 x^2$ रूपी एक बहुपद है, $a_0, a_1, a_2 \\in \\mathbb{R}$ तथा $a_2 \\ne 0$ । यदि $E_1 = \\int_{-1}^{1} f(x)dx - [f(-1) + f(1)]$, $E_2 = \\int_{-1}^{1} f(x)dx - \\frac{1}{2}(f(-1) + 2f(0) + f(1))$ हैं, तथा $|x|, x \\in \\mathbb{R}$ का निरपेक्ष मान है तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$|E_1| < |E_2|$"
+        },
+        {
+          "label": "2",
+          "text": "$|E_1| = 2|E_2|$"
+        },
+        {
+          "label": "3",
+          "text": "$|E_1| = 4|E_2|$"
+        },
+        {
+          "label": "4",
+          "text": "$|E_1| = 8|E_2|$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(11).jpg"
+      ],
+      "printed_page_numbers": [
+        12
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q043",
+      "language": "hi",
+      "original_question_number": 43,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "समाकल समीकरण $y(x) = \\lambda \\int_{0}^{1} (3x - 2)t\\,y(t)dt$, एक प्राचल $\\lambda$ के साथ की",
+      "options": [
+        {
+          "label": "1",
+          "text": "केवल एक अभिलक्षणिक संख्या है।"
+        },
+        {
+          "label": "2",
+          "text": "दो अभिलक्षणिक संख्यायें हैं।"
+        },
+        {
+          "label": "3",
+          "text": "दो से अधिक अभिलक्षणिक संख्यायें हैं।"
+        },
+        {
+          "label": "4",
+          "text": "कोई अभिलक्षणिक संख्या नहीं है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(11).jpg"
+      ],
+      "printed_page_numbers": [
+        12
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q044",
+      "language": "hi",
+      "original_question_number": 44,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "मानें कि प्रारंभिक मान समस्या $y' + 2y = f(x)$, $y(0) = 0$, जहां $f(x) = \\begin{cases} 1, & 0 \\le x \\le 1 \\\\ 0, & x > 1 \\end{cases}$ का एक संतत हल $y(x)$ है। तो $y\\left(\\frac{3}{2}\\right)$ इसके समान है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\frac{\\sinh(1)}{e^3}$"
+        },
+        {
+          "label": "2",
+          "text": "$\\frac{\\cosh(1)}{e^3}$"
+        },
+        {
+          "label": "3",
+          "text": "$\\frac{\\sinh(1)}{e^2}$"
+        },
+        {
+          "label": "4",
+          "text": "$\\frac{\\cosh(1)}{e^2}$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(11).jpg"
+      ],
+      "printed_page_numbers": [
+        12
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q045",
+      "language": "hi",
+      "original_question_number": 45,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "दो भारहीन अवितान्य छड़ों AB तथा BC पर विचारें, जो A पर से टंगे हैं तथा B पर एक नम्य जोड़ से जुड़े हैं। तो निकाय की स्वातंत्र्य कोटि क्या है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "3"
+        },
+        {
+          "label": "2",
+          "text": "4"
+        },
+        {
+          "label": "3",
+          "text": "5"
+        },
+        {
+          "label": "4",
+          "text": "6"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(11).jpg"
+      ],
+      "printed_page_numbers": [
+        12
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q046",
+      "language": "hi",
+      "original_question_number": 46,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "ODE $(xy' - y)^2 = x^2(x^2 - y^2)$ का विचित्र समाकल है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "$y = x \\sin x$"
+        },
+        {
+          "label": "2",
+          "text": "$y = x \\sin\\left(x + \\frac{\\pi}{4}\\right)$"
+        },
+        {
+          "label": "3",
+          "text": "$y = x$"
+        },
+        {
+          "label": "4",
+          "text": "$y = x + \\frac{\\pi}{4}$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(11).jpg"
+      ],
+      "printed_page_numbers": [
+        12
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q047",
+      "language": "hi",
+      "original_question_number": 47,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "प्रारंभिक मान समस्या $\\frac{\\partial u}{\\partial x} + 2\\frac{\\partial u}{\\partial y} = 0$, $u(0, y) = 4e^{-2y}$ पर विचारें। तो $u(1, 1)$ का मान है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "$4e^{-2}$"
+        },
+        {
+          "label": "2",
+          "text": "$4e^2$"
+        },
+        {
+          "label": "3",
+          "text": "$2e^{-4}$"
+        },
+        {
+          "label": "4",
+          "text": "$4e^4$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg"
+      ],
+      "printed_page_numbers": [
+        13
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q048",
+      "language": "hi",
+      "original_question_number": 48,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 3",
+      "question_text": "प्रारंभिक मान समस्या $y' = 2\\sqrt{y}$, $y(0) = a$",
+      "options": [
+        {
+          "label": "1",
+          "text": "का एक अद्वितीय हल है यदि $a < 0$"
+        },
+        {
+          "label": "2",
+          "text": "का कोई हल नहीं है यदि $a > 0$"
+        },
+        {
+          "label": "3",
+          "text": "के अनंततः कई हल हैं यदि $a = 0$"
+        },
+        {
+          "label": "4",
+          "text": "का एक अद्वितीय हल है यदि $a \\ge 0$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg"
+      ],
+      "printed_page_numbers": [
+        13
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q049",
+      "language": "hi",
+      "original_question_number": 49,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "6 छिद्रों में दस गेंद यादृच्छिकतः डाले जाते हैं। तो दो अग्रांत छिद्रों पर गेंदों की कुल प्रत्याशित संख्या है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "10/6."
+        },
+        {
+          "label": "2",
+          "text": "10/3."
+        },
+        {
+          "label": "3",
+          "text": "1/6."
+        },
+        {
+          "label": "4",
+          "text": "6/10."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg"
+      ],
+      "printed_page_numbers": [
+        13
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q050",
+      "language": "hi",
+      "original_question_number": 50,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $X, Y$ स्वतंत्र यादृच्छिक चर हैं तथा $Z = \\frac{X - Y}{2} + 3$ है। यदि $X$ का अभिलक्षणिक फलन $\\varphi$ है तथा $Y$ का अभिलक्षणिक फलन $\\psi$ है, तो $Z$ का अभिलक्षणिक फलन $\\theta$ है, जहां",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\theta(t) = e^{-i3t}\\varphi(2t)\\psi(-2t).$"
+        },
+        {
+          "label": "2",
+          "text": "$\\theta(t) = e^{i3t}\\varphi\\left(\\frac{t}{2}\\right)\\psi\\left(-\\frac{t}{2}\\right).$"
+        },
+        {
+          "label": "3",
+          "text": "$\\theta(t) = e^{-i3t}\\varphi\\left(\\frac{t}{2}\\right)\\psi\\left(\\frac{t}{2}\\right).$"
+        },
+        {
+          "label": "4",
+          "text": "$\\theta(t) = e^{-i3t}\\varphi\\left(\\frac{t}{2}\\right)\\psi\\left(\\frac{-t}{2}\\right).$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg"
+      ],
+      "printed_page_numbers": [
+        13
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q051",
+      "language": "hi",
+      "original_question_number": 51,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $X_n, X$ यचादृच्छिक चर हैं तथा $X_n$ बंटन में $X$ पर तथा $(-1)^n X_n$ भी बंटन में $X$ पर अभिसरित होते हैं। तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$X$ का एक सममित बंटन होना चाहिए।"
+        },
+        {
+          "label": "2",
+          "text": "$X$ को शून्य होना चाहिए।"
+        },
+        {
+          "label": "3",
+          "text": "$X$ का कुछ घनत्व होना चाहिए।"
+        },
+        {
+          "label": "4",
+          "text": "$X^2$ को अचर होना चाहिए।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg"
+      ],
+      "printed_page_numbers": [
+        13
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-001",
+        "REV-B1-003"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q052",
+      "language": "hi",
+      "original_question_number": 52,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "$\\{N(t) : t \\ge 0\\}$ एक प्वासों प्रक्रिया है, गति $\\lambda > 0$ युक्त। मानें कि $X_n = N(n)$, $n = 0, 1, 2, \\cdots$ | निम्न में से कौन सा सही है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\{X_n\\}$ एक क्षणिक मॉर्कोव श्रृंखला है।"
+        },
+        {
+          "label": "2",
+          "text": "$\\{X_n\\}$ एक पुनरावर्ती मॉर्कोव श्रृंखला है, परंतु उसका कोई स्तब्ध बंटन नहीं है।"
+        },
+        {
+          "label": "3",
+          "text": "$\\{X_n\\}$ का एक स्तब्ध बंटन है।"
+        },
+        {
+          "label": "4",
+          "text": "$\\{X_n\\}$ एक अलघुकरणीय मार्कोव श्रृंखला है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(12).jpg",
+        "mathA_June2015(13).jpg"
+      ],
+      "printed_page_numbers": [
+        13,
+        14
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q053",
+      "language": "hi",
+      "original_question_number": 53,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि कुछ $n \\ge 1$ तथा $0 < p < 1$ के लिए $X \\sim \\text{द्विपद } (n, p)$ है तथा $Y \\sim \\text{प्वासों } (\\lambda)$, कुछ $\\lambda > 0$ के लिए। मानें कि $E[X] = E[Y]$ । तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\text{Var}(X) = \\text{Var}(Y)$"
+        },
+        {
+          "label": "2",
+          "text": "$\\text{Var}(X) < \\text{Var}(Y)$"
+        },
+        {
+          "label": "3",
+          "text": "$\\text{Var}(Y) < \\text{Var}(X)$"
+        },
+        {
+          "label": "4",
+          "text": "$n, p$ तथा $\\lambda$ के मानों पर निर्भर, $\\text{Var}(X)$, $\\text{Var}(Y)$ से अधिक या कम हो सकता है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(13).jpg"
+      ],
+      "printed_page_numbers": [
+        14
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q054",
+      "language": "hi",
+      "original_question_number": 54,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $X_1, X_2, \\cdots, X_7$ $N(\\mu, \\sigma^2)$ से निकाला गया एक यादृच्छिक प्रतिदर्श है, जहां $\\mu$ तथा $\\sigma^2$ अज्ञात हैं। $H_0 : \\mu = 2$ बनाम $H_1 : \\mu > 2$ परीक्षण समस्या के बारे में विचारें । मानें कि $x_1, x_2, \\cdots, x_7$ के प्रेक्षित मान $1.2, 1.3, 1.7, 1.8, 2.1, 2.3, 2.7$ हैं। यदि हम एकसमानतः शक्ततम परीक्षण का उपयोग करें, तो निम्न में से कौन सा सही है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$5\\%$ तथा $1\\%$ दोनों सार्थकता स्तरों पर $H_0$ स्वीकार किया जाता है।"
+        },
+        {
+          "label": "2",
+          "text": "$5\\%$ तथा $1\\%$ दोनों सार्थकता स्तरों पर $H_0$ अस्वीकार किया जाता है।"
+        },
+        {
+          "label": "3",
+          "text": "$5\\%$ सार्थकता स्तर पर $H_0$ अस्वीकार किया जाता है, परंतु $1\\%$ सार्थकता स्तर पर स्वीकार किया जाता है।"
+        },
+        {
+          "label": "4",
+          "text": "$1\\%$ सार्थकता स्तर पर $H_0$ अस्वीकार किया जाता है, परंतु $5\\%$ सार्थकता स्तर पर स्वीकार किया जाता है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(13).jpg"
+      ],
+      "printed_page_numbers": [
+        14
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q055",
+      "language": "hi",
+      "original_question_number": 55,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $X_i \\mid \\theta_i \\sim N(\\theta_i, \\sigma^2), i = 1, 2$ स्वतंत्रतः बंटित हैं। पूर्व बंटन के अंदर $\\theta_1$ तथा $\\theta_2$ स्वतंत्रतः सर्वथासमानतः बंटित $N(\\mu, \\tau^2)$ हैं, जहां $\\sigma^2, \\mu$ तथा $\\tau^2$ ज्ञात हैं। तो निम्न में से कौन-सा, $X_1$ तथा $X_2$ के उपांत बंटन बारे में सही हैं?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$X_1$ तथा $X_2$ स्वतंत्रतः एवं सर्वथासमानतः $N(\\mu, \\tau^2 + \\sigma^2)$ बंटित हैं।"
+        },
+        {
+          "label": "2",
+          "text": "$X_1$ तथा $X_2$ प्रसामन्यतः बंटित नहीं हैं।"
+        },
+        {
+          "label": "3",
+          "text": "$X_1$ तथा $X_2$, $N(\\mu, \\tau^2 + \\sigma^2)$ हैं परंतु वे स्वतंत्र नहीं हैं।"
+        },
+        {
+          "label": "4",
+          "text": "$X_1$ तथा $X_2$ प्रसामन्यतः बंटित हैं परंतु सर्वथासमानतः बंटित नहीं हैं।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(13).jpg"
+      ],
+      "printed_page_numbers": [
+        14
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-001",
+        "REV-B1-004"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q056",
+      "language": "hi",
+      "original_question_number": 56,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "निदर्श $Y_i = i\\beta + \\epsilon_i, i = 1, 2, 3$, जहां $\\epsilon_1, \\epsilon_2, \\epsilon_3$ क्रमशः माध्य $0$ तथा प्रसरण $\\sigma^2, 2\\sigma^2, 3\\sigma^2$ के साथ स्वतंत्रतः बंटित हैं, पर विचारें। निम्न में से कौन-सा $\\beta$ का श्रेष्ठतम रैखिक अनभिनत आकल है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\frac{y_1 + 2y_2 + 3y_3}{6}.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\frac{6}{11}\\left(y_1 + \\frac{y_2}{2} + \\frac{y_3}{3}\\right).$"
+        },
+        {
+          "label": "3",
+          "text": "$\\frac{y_1 + y_2 + y_3}{6}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\frac{3y_1 + 2y_2 + y_3}{10}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(14).jpg"
+      ],
+      "printed_page_numbers": [
+        15
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q057",
+      "language": "hi",
+      "original_question_number": 57,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $Y = (Y_1, \\cdots, Y_n)'$ बहुचर प्रसामान्य बंटन $N_n(0, I)$ रखते हैं। $\\sum_{i=1}^{n} Y_i$ के दिये जाने पर $Y$ के सप्रतिबंध बंटन का सहप्रसरण आव्यूह निम्न में से कौन-सा है?($\\mathbf{1}$ $n \\times 1$ सदिश को निर्दिष्ट करता है, जिसके सभी अवयव $1$ हैं)",
+      "options": [
+        {
+          "label": "1",
+          "text": "$I.$"
+        },
+        {
+          "label": "2",
+          "text": "$I + \\frac{\\mathbf{1}\\mathbf{1}'}{n}.$"
+        },
+        {
+          "label": "3",
+          "text": "$I - \\frac{\\mathbf{1}\\mathbf{1}'}{n}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\frac{\\mathbf{1}\\mathbf{1}'}{n}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(14).jpg"
+      ],
+      "printed_page_numbers": [
+        15
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q058",
+      "language": "hi",
+      "original_question_number": 58,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $k$ स्तरियां हैं, हर एक $N = kM$ ईकाइयों के साथ, आमाप $M$ का। $i^{th}$ स्तरी से अमाप $n_i$ का एक प्रतिदर्श निकालें, प्रतिस्थापन के साथ तथा $i$वीं ($i = 1, 2, \\cdots, k$) स्तरी से चुने गये प्रतिदर्श के अध्ययन चर के माध्य को $\\bar{y}_i$ से निर्दिष्ट करें। परिभाषित करें कि $\\bar{y}_s = \\frac{1}{k}\\sum_{i=1}^{k} \\bar{y}_i$ तथा $\\bar{y}_w = \\frac{\\sum_{i=1}^{k} n_i \\bar{y}_i}{n}$ हैं। निम्न में से कौन-सा आवश्यकतः सही है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "समष्टि माध्य के लिए $\\bar{y}_s$ अनभिनत है परंतु $\\bar{y}_w$ अनभिनत नहीं है।"
+        },
+        {
+          "label": "2",
+          "text": "समष्टि माध्य के लिए $\\bar{y}_s$ अनभिनत नहीं है परंतु $\\bar{y}_w$ अनभिनत है।"
+        },
+        {
+          "label": "3",
+          "text": "$\\bar{y}_s$ तथा $\\bar{y}_w$, दोनों समष्टि माध्य के लिए अनभिनत है।"
+        },
+        {
+          "label": "4",
+          "text": "समष्टि माध्य के लिए $\\bar{y}_s$ या $\\bar{y}_w$, दोनों में से कोई भी अनभिनत नहीं है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(14).jpg"
+      ],
+      "printed_page_numbers": [
+        15
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-001",
+        "REV-B1-005"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q059",
+      "language": "hi",
+      "original_question_number": 59,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "प्राचल $(b, k, v, r, \\lambda)$ युक्त संतुलित अपूर्ण खण्ड अभिकल्प (BIBD) के बारे में विचारें । BIBD के संभावित प्राचल निम्न में से कौन-से नहीं हो सकते?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$(b - 1, k - \\lambda, b - k, k, \\lambda).$"
+        },
+        {
+          "label": "2",
+          "text": "$(b, v - k, v, b - r, b - 2r + \\lambda).$"
+        },
+        {
+          "label": "3",
+          "text": "$\\left(\\frac{v(v-1)}{2}, 2, v, v - 1, 1\\right).$"
+        },
+        {
+          "label": "4",
+          "text": "$(k, b, r, v, \\lambda - 1).$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(15).jpg"
+      ],
+      "printed_page_numbers": [
+        16
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q060",
+      "language": "hi",
+      "original_question_number": 60,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": null,
+      "subsection": "UNIT - 4",
+      "question_text": "मानें कि $X_1, X_2, \\cdots, X_n$ स्वतंत्रतः तथा सर्वथासमानतः बंटित यादृच्छिक चर हैं जिनका माध्य $\\frac{1}{\\lambda}$ के साथ एक चरघातांकी बंटन है मानें कि $S_n = X_1 + X_2 + \\cdots + X_n$ तथा $N = \\inf \\{n \\ge 1 : S_n > 1\\}$ हैं। तो $\\text{Var}(N)$ इस समान है:",
+      "options": [
+        {
+          "label": "1",
+          "text": "1."
+        },
+        {
+          "label": "2",
+          "text": "$\\lambda.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\lambda^2.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\infty.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(15).jpg"
+      ],
+      "printed_page_numbers": [
+        16
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [
+        "REV-B1-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q061",
+      "language": "hi",
+      "original_question_number": 61,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "$n \\ge 1$ के लिए, मानें कि $g_n(x) = \\sin^2\\left(x + \\frac{1}{n}\\right), x \\in [0, \\infty)$ तथा $f_n(x) = \\int_{0}^{x} g_n(t)dt$ हैं। तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$[0, \\infty)$ पर बिन्दुवत एक फलन $f$ तक $\\{f_n\\}$ अभिसारित होता है, परंतु $[0, \\infty)$ पर एकसमानतः अभिसारित नहीं होता।"
+        },
+        {
+          "label": "2",
+          "text": "$[0, \\infty)$ पर बिन्दुवत किसी भी फलन तक $\\{f_n\\}$ अभिसारित नहीं होता।"
+        },
+        {
+          "label": "3",
+          "text": "$[0, 1]$ पर $\\{f_n\\}$ एकसमानतः अभिसारित होता है।"
+        },
+        {
+          "label": "4",
+          "text": "$[0, \\infty)$ पर $\\{f_n\\}$ एकसमानतः अभिसारित होता है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(15).jpg"
+      ],
+      "printed_page_numbers": [
+        16
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q062",
+      "language": "hi",
+      "original_question_number": 62,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $a$ एक धन वास्तविक संख्या है। निम्न समाकलों में से कौन सा अभिसारी है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\int_{0}^{a} \\frac{1}{x^4} dx.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\int_{0}^{a} \\frac{1}{\\sqrt{x}} dx.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\int_{4}^{\\infty} \\frac{1}{x \\log_e x} dx.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\int_{5}^{\\infty} \\frac{1}{x (\\log_e x)^2} dx.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(15).jpg"
+      ],
+      "printed_page_numbers": [
+        16
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q063",
+      "language": "hi",
+      "original_question_number": 63,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "$\\mathbb{R}^2$ में निम्न समुच्चयों में से किसका धन लेबेग माप है? [दो समुच्चयों $A, B \\subseteq \\mathbb{R}^2$ के लिए, $A + B = \\{a + b \\mid a \\in A, b \\in B\\}$]",
+      "options": [
+        {
+          "label": "1",
+          "text": "$S = \\{(x, y) \\mid x^2 + y^2 = 1\\}$"
+        },
+        {
+          "label": "2",
+          "text": "$S = \\{(x, y) \\mid x^2 + y^2 < 1\\}$"
+        },
+        {
+          "label": "3",
+          "text": "$S = \\{(x, y) \\mid x = y\\} + \\{(x, y) \\mid x = -y\\}$"
+        },
+        {
+          "label": "4",
+          "text": "$S = \\{(x, y) \\mid x = y\\} + \\{(x, y) \\mid x = y\\}$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(16).jpg"
+      ],
+      "printed_page_numbers": [
+        17
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q064",
+      "language": "hi",
+      "original_question_number": 64,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "निम्न फलनों के समुच्चयों में से कौन-सा अगणनीय है ? ($\\mathbb{N}$ धनपूर्ण संख्याओं की समुच्चय को निर्दिष्ट करता है)",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\{f \\mid f : \\mathbb{N} \\to \\{1, 2\\}\\}.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\{f \\mid f : \\{1, 2\\} \\to \\mathbb{N}\\}.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\{f \\mid f : \\{1, 2\\} \\to \\mathbb{N},\\; f(1) \\le f(2)\\}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\{f \\mid f : \\mathbb{N} \\to \\{1, 2\\},\\; f(1) \\le f(2)\\}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(16).jpg"
+      ],
+      "printed_page_numbers": [
+        17
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q065",
+      "language": "hi",
+      "original_question_number": 65,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $\\mathbb{R}$ पर एक परिबद्ध फलन $f$ है, तथा $a \\in \\mathbb{R}$. $\\delta > 0$ के लिए मानें कि, $\\omega(a, \\delta) = \\sup |f(x) - f(a)|$, $x \\in [a - \\delta, a + \\delta]$. तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\omega(a, \\delta_1) \\le \\omega(a, \\delta_2)$ if $\\delta_1 \\le \\delta_2$."
+        },
+        {
+          "label": "2",
+          "text": "$\\lim_{\\delta \\to 0+} \\omega(a, \\delta) = 0$ सभी $a \\in \\mathbb{R}$ के लिए।"
+        },
+        {
+          "label": "3",
+          "text": "$\\lim_{\\delta \\to 0+} \\omega(a, \\delta)$ के अस्तित्व की आवश्यकता नहीं है।"
+        },
+        {
+          "label": "4",
+          "text": "$\\lim_{\\delta \\to 0+} \\omega(a, \\delta) = 0$ यदि तथा केवल यदि $a$ पर $f$ संतत है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(16).jpg"
+      ],
+      "printed_page_numbers": [
+        17
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-006"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q066",
+      "language": "hi",
+      "original_question_number": 66,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "$n \\ge 2$ के लिए, मानें कि $a_n = \\frac{1}{n \\log n}$ है। तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "अनुक्रम $\\{a_n\\}_{n=2}^{\\infty}$ अभिसारी है।"
+        },
+        {
+          "label": "2",
+          "text": "श्रेणी $\\sum_{n=2}^{\\infty} a_n$ अभिसारी है।"
+        },
+        {
+          "label": "3",
+          "text": "श्रेणी $\\sum_{n=2}^{\\infty} a_n^2$ अभिसारी है।"
+        },
+        {
+          "label": "4",
+          "text": "श्रेणी $\\sum_{n=2}^{\\infty} (-1)^n a_n$ अभिसारी है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(16).jpg"
+      ],
+      "printed_page_numbers": [
+        17
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q067",
+      "language": "hi",
+      "original_question_number": 67,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $\\{a_0, a_1, a_2, \\ldots\\}$ वास्तविक संख्याओं का एक अनुक्रम है। किसी भी $k \\ge 1$ के लिए, मानें कि $s_n = \\sum_{k=0}^{n} a_{2k}$ है। निम्न कथनों में से कौन सा सही है?",
+      "options": [
+        {
+          "label": "1",
+          "text": "यदि $\\lim_{n \\to \\infty} s_n$ का अस्तित्व है, तो $\\sum_{m=0}^{\\infty} a_m$ का अस्तित्व है।"
+        },
+        {
+          "label": "2",
+          "text": "यदि $\\lim_{n \\to \\infty} s_n$ का अस्तित्व है, तो $\\sum_{m=0}^{\\infty} a_m$ के अस्तित्व होने की आवश्यकता नहीं है।"
+        },
+        {
+          "label": "3",
+          "text": "यदि $\\sum_{m=0}^{\\infty} a_m$ का अस्तित्व है, तो $\\lim_{n \\to \\infty} s_n$ का अस्तित्व है।"
+        },
+        {
+          "label": "4",
+          "text": "यदि $\\sum_{m=0}^{\\infty} a_m$ का अस्तित्व है, तो $\\lim_{n \\to \\infty} s_n$ के अस्तित्व होने की आवश्यकता नहीं है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(16).jpg"
+      ],
+      "printed_page_numbers": [
+        17
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-007"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q068",
+      "language": "hi",
+      "original_question_number": 68,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $F : \\mathbb{R}^n \\times \\mathbb{R}^n \\to \\mathbb{R}$ फलन $F(x, y) = \\langle Ax, y \\rangle$ है जहां $\\langle , \\rangle$ $\\mathbb{R}^n$ का मानक आंतर गुणनफल है, तथा $A$ एक $n \\times n$ वास्तविक आव्यूह है। यहां $D$ संपूर्ण अवकलज को निर्दिष्ट करता है। निम्न कथनों में कौन-से सही हैं?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$(DF(x, y))(u, v) = \\langle Au, y \\rangle + \\langle Ax, v \\rangle.$"
+        },
+        {
+          "label": "2",
+          "text": "$(DF(x, y))(0, 0) = 0.$"
+        },
+        {
+          "label": "3",
+          "text": "कुछ $(x, y) \\in \\mathbb{R}^n \\times \\mathbb{R}^n$ के लिए $DF(x, y)$ अस्तित्व नहीं रखता।"
+        },
+        {
+          "label": "4",
+          "text": "$DF(x, y)$, $(x, y) = (0, 0)$ पर अस्तित्व नहीं रखता।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(17).jpg"
+      ],
+      "printed_page_numbers": [
+        18
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q069",
+      "language": "hi",
+      "original_question_number": 69,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $f : \\mathbb{R}^n \\to \\mathbb{R}^n$ एक संतत फलन है ताकि $\\int_{\\mathbb{R}^n} |f(x)|dx < \\infty$ है। मानें कि $A$ एक वास्तविक $n \\times n$ व्युत्करणीय आव्यूह है तथा $x, y \\in \\mathbb{R}^n$ के लिए मानें कि $\\langle x, y \\rangle$, $\\mathbb{R}^n$ पर मानक आंतर गुणनफल को निर्दिष्ट करता है। तो $\\int_{\\mathbb{R}^n} f(Ax) e^{i\\langle y, x \\rangle} dx =$",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\int_{\\mathbb{R}^n} f(x) e^{i\\langle (A^{-1})^T y, x \\rangle} \\frac{dx}{|\\det A|}$"
+        },
+        {
+          "label": "2",
+          "text": "$\\int_{\\mathbb{R}^n} f(x) e^{i\\langle A^T y, x \\rangle} \\frac{dx}{|\\det A|}.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\int_{\\mathbb{R}^n} f(x) e^{i\\langle (A^T)^{-1} y, x \\rangle} dx.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\int_{\\mathbb{R}^n} f(x) e^{i\\langle A^{-1} y, x \\rangle} \\frac{dx}{|\\det A|}$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(17).jpg"
+      ],
+      "printed_page_numbers": [
+        18
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-009"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q070",
+      "language": "hi",
+      "original_question_number": 70,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "एक $n \\times n$ सम्मिश्र आव्यूह $A$, $A^k = I_n$, ($n \\times n$ तत्समक आव्यूह, जहां $k$ एक धन पूर्णांक $> 1$ है) का समाधान करता है। मानें कि $A$ का एक अभिलक्षणिक मान $1$ नहीं है। तो निम्न कथनों में से कौन-से आवश्यकतः सही हैं?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$A$ विकर्णनीय है।"
+        },
+        {
+          "label": "2",
+          "text": "$A + A^2 + \\cdots + A^{k-1} = 0$, $n \\times n$ शून्य आव्यूह"
+        },
+        {
+          "label": "3",
+          "text": "$\\text{tr}(A) + \\text{tr}(A^2) + \\cdots + \\text{tr}(A^{k-1}) = -n.$"
+        },
+        {
+          "label": "4",
+          "text": "$A^{-1} + A^{-2} + \\cdots + A^{-(k-1)} = -I_n.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(17).jpg"
+      ],
+      "printed_page_numbers": [
+        18
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q071",
+      "language": "hi",
+      "original_question_number": 71,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $3 \\times 3$ वास्तविक आव्यूहों $A$ का समुच्चय $S$ है, $A^T A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ के साथ। तो समुच्चय $S$ अंतर्विष्ट करता है",
+      "options": [
+        {
+          "label": "1",
+          "text": "एक शून्यभावी आव्यूह"
+        },
+        {
+          "label": "2",
+          "text": "जाति 1 का एक आव्यूह"
+        },
+        {
+          "label": "3",
+          "text": "जाति 2 का एक आव्यूह"
+        },
+        {
+          "label": "4",
+          "text": "एक शून्येतर विषम सममित आव्यूह"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(17).jpg"
+      ],
+      "printed_page_numbers": [
+        18
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q072",
+      "language": "hi",
+      "original_question_number": 72,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $S : \\mathbb{R}^n \\to \\mathbb{R}^n$, एक स्थिर $\\alpha \\in \\mathbb{R}, \\alpha \\ne 0$ के लिए $S(v) = \\alpha v$ दिया जाता है। मानें कि $T : \\mathbb{R}^n \\to \\mathbb{R}^n$ एक रैखिक रूपांतरण है ताकि $T$ के रैखिकतः स्वतंत्र अभिलक्षणिक सदिशों का एक समुच्चय $B = \\{v_1, \\ldots, v_n\\}$ है। तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$B$ के सापेक्ष $T$ का आव्यूह विकर्ण है।"
+        },
+        {
+          "label": "2",
+          "text": "$B$ के सापेक्ष $(T - S)$ का आव्यूह विकर्ण है।"
+        },
+        {
+          "label": "3",
+          "text": "$B$ के सापेक्ष $T$ का आव्यूह आवश्यकतः विकर्ण नहीं है, परंतु उपरी त्रिभुज है।"
+        },
+        {
+          "label": "4",
+          "text": "$B$ के सापेक्ष $T$ का आव्यूह विकर्ण है, परंतु $B$ के सापेक्ष $(T - S)$ का आव्यूह विकर्ण नहीं है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(18).jpg"
+      ],
+      "printed_page_numbers": [
+        19
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q073",
+      "language": "hi",
+      "original_question_number": 73,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "मानें कि $A = \\begin{pmatrix} a & b & c \\\\ 0 & a & d \\\\ 0 & 0 & a \\end{pmatrix}$ एक $3 \\times 3$ आव्यूह है, जहां $a, b, c, d$ पूर्णांक हैं। तो हमें पाना चाहिये:",
+      "options": [
+        {
+          "label": "1",
+          "text": "यदि $a \\ne 0$, तो एक बहुपद $p \\in \\mathbb{Q}[x]$ है ताकि $A$ का व्युत्क्रम $p(A)$ है।"
+        },
+        {
+          "label": "2",
+          "text": "हर बहुपद $q \\in \\mathbb{Z}[x]$ के लिए, आव्यूह $q(A) = \\begin{pmatrix} q(a) & q(b) & q(c) \\\\ 0 & q(a) & q(d) \\\\ 0 & 0 & q(a) \\end{pmatrix}$ है।"
+        },
+        {
+          "label": "3",
+          "text": "किसी धन पूर्णांक $n$ के लिए यदि $A^n = 0$ है, तो $A^3 = 0$ है।"
+        },
+        {
+          "label": "4",
+          "text": "$A$ रूप $\\begin{pmatrix} a' & 0 & c' \\\\ 0 & a' & 0 \\\\ 0 & 0 & a' \\end{pmatrix}$ के हर आव्यूह के साथ क्रमविनिमय करता है।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(18).jpg"
+      ],
+      "printed_page_numbers": [
+        19
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q074",
+      "language": "hi",
+      "original_question_number": 74,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "भाग 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "$x \\in \\mathbb{R}$ के लिए मानें कि $p_n(x) = x^n$ तथा $\\wp = \\text{span}\\{p_0, p_1, p_2, \\ldots\\}$ हैं। तो",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\mathbb{R}$ पर सभी वास्तविक मान संतत फलनों की सदिश समष्टि $\\wp$ है।"
+        },
+        {
+          "label": "2",
+          "text": "$\\mathbb{R}$ पर सभी वास्तविक मान संतत फलनों की उपसमष्टि $\\wp$ है।"
+        },
+        {
+          "label": "3",
+          "text": "$\\mathbb{R}$ पर सभी संतत फलनों की सदिश समष्टि में एक रैखिकतः स्वतंत्र समुच्चय $\\{p_0, p_1, p_2, \\ldots\\}$ है।"
+        },
+        {
+          "label": "4",
+          "text": "त्रिकोणमितीय फलन $\\wp$ से संबंध रखते हैं।"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(18).jpg"
+      ],
+      "printed_page_numbers": [
+        19
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B1-011"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    }
+  ]
+}

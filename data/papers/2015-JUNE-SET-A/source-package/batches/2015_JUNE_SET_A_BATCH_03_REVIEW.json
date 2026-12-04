@@ -1,0 +1,201 @@
+{
+  "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+  "batch_number": 3,
+  "paper_complete": true,
+  "batch_counts": {
+    "source_images_processed": 10,
+    "printed_pages_identified": 10,
+    "questions_with_diagrams": 3,
+    "visual_assets_extracted": 2,
+    "total_unique_review_issues": 11
+  },
+  "validation_summary": {
+    "ENGLISH": {
+      "total_questions_in_batch_3": 40,
+      "complete_questions": 40,
+      "incomplete_questions": 0,
+      "transcribed_unverified": 37,
+      "needs_human_review": 3,
+      "missing": 0,
+      "verified_against_source": 0,
+      "unresolved_review_issues": 3
+    },
+    "HINDI": {
+      "total_questions_in_batch_3": 38,
+      "complete_questions": 38,
+      "incomplete_questions": 0,
+      "transcribed_unverified": 30,
+      "needs_human_review": 8,
+      "missing": 0,
+      "verified_against_source": 0,
+      "unresolved_review_issues": 8
+    },
+    "LANGUAGE_PAIRING": {
+      "matching_complete_pairs_within_batch_3": 38,
+      "cross_batch_pairs_completed_in_batch_3": [
+        "2015-JUNE-A-Q004 (hi from Batch 2 + en from Batch 3)",
+        "2015-JUNE-A-Q112 (hi from Batch 2 + en from Batch 3)"
+      ],
+      "questions_missing_hindi_text_in_batch_3": [],
+      "questions_missing_english_text_in_batch_3": [],
+      "questions_with_mismatched_numbering_or_options": [],
+      "duplicate_questions_detected": 0
+    }
+  },
+  "issues": [
+    {
+      "issue_id": "REV-B3-001",
+      "question_id": "2015-JUNE-A-Q004",
+      "applies_to_languages": [
+        "en"
+      ],
+      "source_image_filename": "mathA_June2015(3).jpg",
+      "printed_page_number": 4,
+      "category": "CROSS_BATCH_COMPLETION_AND_SHARED_ASSET",
+      "exact_problem": "Batch 3 page 4 completes Q4 English (resolving REV-B2-001 from Batch 2). Diagram on page 4 has identical language-neutral labels (130, 130, 130, x) and references shared asset 2015-JUNE-A-Q004-FIG01.png extracted in Batch 2.",
+      "what_is_readable": "Complete English stem, diagram, and 4 options (60, 50, 40, 30) on printed page 4.",
+      "what_is_uncertain": "None — verify shared diagram asset alignment during human review.",
+      "what_needs_human_checking": "Confirm 2015-JUNE-A-Q004-FIG01.png matches both page 3 (hi) and page 4 (en)."
+    },
+    {
+      "issue_id": "REV-B3-002",
+      "question_id": "2015-JUNE-A-Q014",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(5).jpg",
+      "printed_page_number": 6,
+      "category": "SOURCE_PRINT_TYPO_AND_ENGLISH_LABELS_IN_HINDI_GRAPH",
+      "exact_problem": "Hindi Option 1 starts with 'जभी' instead of 'जब भी'. Additionally, the graph printed above Hindi Q14 uses English axis/legend labels ('Medals Won', 'Year', 'Total', 'Gold'), identical to the English Q14 graph (shared asset 2015-JUNE-A-Q014-FIG01.png).",
+      "what_is_readable": "Zoomed crop confirms 'जभी' in Hindi Option 1 and English labels on both graphs.",
+      "what_is_uncertain": "None — source wording and shared diagram preserved verbatim.",
+      "what_needs_human_checking": "Verify 'जभी' and confirm English-labeled graph 2015-JUNE-A-Q014-FIG01.png is shared cleanly across both languages."
+    },
+    {
+      "issue_id": "REV-B3-003",
+      "question_id": "2015-JUNE-A-Q015",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(5).jpg",
+      "printed_page_number": 6,
+      "category": "SOURCE_PRINT_GRAMMAR_TYPO_HINDI",
+      "exact_problem": "Printed Hindi stem reads 'खिलौने एक की पेंदा 4 x 4 cm^2 का एक वर्ग है।' and 'खिलौना बनाने कितने खण्डों की आवश्यकता है?' (missing 'के लिए').",
+      "what_is_readable": "Zoomed crop confirms both phrases exactly as printed.",
+      "what_is_uncertain": "None — preserved strictly verbatim.",
+      "what_needs_human_checking": "Confirm verbatim Hindi wording against printed page 6."
+    },
+    {
+      "issue_id": "REV-B3-004",
+      "question_id": "2015-JUNE-A-Q017",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(6).jpg",
+      "printed_page_number": 7,
+      "category": "LANGUAGE_VERSION_DIFFERENCE_POINT_LABEL",
+      "exact_problem": "Hindi version prints 'कोण अर्धक पर बिंदु A स्थित है।' (explicitly naming point A), whereas English version prints 'A point is located on the angle bisector.' (no point name).",
+      "what_is_readable": "Both versions are clearly readable on printed page 7.",
+      "what_is_uncertain": "None — each language preserved independently and verbatim.",
+      "what_needs_human_checking": "Confirm bilingual divergence is faithfully preserved."
+    },
+    {
+      "issue_id": "REV-B3-005",
+      "question_id": "2015-JUNE-A-Q020",
+      "applies_to_languages": [
+        "en"
+      ],
+      "source_image_filename": "mathA_June2015(6).jpg",
+      "printed_page_number": 7,
+      "category": "RIGHT_MARGIN_CLIPPING_ENGLISH",
+      "exact_problem": "In English Q20 step (2), the word 'are' at the right margin is partially clipped/faded in the scan, visibly showing '(as both sides ar' followed by 'zero)' on the next line.",
+      "what_is_readable": "'(as both sides ar' and 'zero)' are visible; the final 'e' of 'are' is cut off at the scan margin.",
+      "what_is_uncertain": "Whether the original printed paper had 'are' before scanning crop.",
+      "what_needs_human_checking": "Check original scan margin of mathA_June2015(6).jpg; currently preserved verbatim as 'ar' without guessing."
+    },
+    {
+      "issue_id": "REV-B3-006",
+      "question_id": "2015-JUNE-A-Q027",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(8).jpg",
+      "printed_page_number": 9,
+      "category": "UNTRANSLATED_ENGLISH_IN_HINDI_OPTIONS",
+      "exact_problem": "Printed Hindi Options 1-4 retain English 'trace' (e.g., '(trace(AB))^2', 'trace(AB^2 A)', 'trace((AB)^2)', 'trace(BABA)').",
+      "what_is_readable": "Clearly printed as 'trace' in Hindi Options 1-4 on printed page 9.",
+      "what_is_uncertain": "None — preserved verbatim without translating.",
+      "what_needs_human_checking": "Confirm verbatim preservation."
+    },
+    {
+      "issue_id": "REV-B3-007",
+      "question_id": "2015-JUNE-A-Q030",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(8).jpg",
+      "printed_page_number": 9,
+      "category": "UNTRANSLATED_MATH_OPERATOR_IN_HINDI",
+      "exact_problem": "Hindi stem uses 'dim Ker T^i' in English/mathematical notation.",
+      "what_is_readable": "Clearly printed as 'k_i := dim Ker T^i' on printed page 9.",
+      "what_is_uncertain": "None — preserved verbatim.",
+      "what_needs_human_checking": "Confirm notation matches printed page 9."
+    },
+    {
+      "issue_id": "REV-B3-008",
+      "question_id": "2015-JUNE-A-Q033",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(9).jpg",
+      "printed_page_number": 10,
+      "category": "SOURCE_PRINT_TYPO_HINDI",
+      "exact_problem": "Printed Hindi stem spells 'वास्तवकि' instead of 'वास्तविक'.",
+      "what_is_readable": "Zoomed crop confirms 'वास्तवकि' on printed page 10.",
+      "what_is_uncertain": "None — source print typo preserved verbatim.",
+      "what_needs_human_checking": "Confirm Hindi spelling matches printed page 10."
+    },
+    {
+      "issue_id": "REV-B3-009",
+      "question_id": "2015-JUNE-A-Q112",
+      "applies_to_languages": [
+        "en"
+      ],
+      "source_image_filename": "mathA_June2015(28).jpg",
+      "printed_page_number": 29,
+      "category": "CROSS_BATCH_COMPLETION",
+      "exact_problem": "Batch 3 page 29 supplies the remaining English stem and options 1-4 of Q112 (resolving REV-B2-015 from Batch 2). Also confirms Option 4 formula \\frac{\\bar{D}}{\\sqrt{\\Sigma(D_i - \\bar{D})^2}} matches Hindi Option 4 from page 28.",
+      "what_is_readable": "Remaining English stem and all 4 options clearly readable on printed page 29.",
+      "what_is_uncertain": "None — verify seamless merge across pages 28 and 29.",
+      "what_needs_human_checking": "Confirm merged English Q112 stem and options against pages 28-29."
+    },
+    {
+      "issue_id": "REV-B3-010",
+      "question_id": "2015-JUNE-A-Q114",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(28).jpg",
+      "printed_page_number": 29,
+      "category": "SOURCE_PRINT_TYPO_AND_MIXED_NOTATION_HINDI",
+      "exact_problem": "Printed Hindi stem reads 'सार्व उपादन प्रसारण \\sigma^2' (instead of standard 'सार्व प्रसरण') and prints '\\theta_i's' (English plural 's).",
+      "what_is_readable": "Zoomed crop confirms 'सार्व उपादन प्रसारण' and '\\theta_i's' on page 29.",
+      "what_is_uncertain": "None — source text preserved verbatim.",
+      "what_needs_human_checking": "Verify against printed page 29."
+    },
+    {
+      "issue_id": "REV-B3-011",
+      "question_id": "2015-JUNE-A-Q119",
+      "applies_to_languages": [
+        "hi"
+      ],
+      "source_image_filename": "mathA_June2015(30).jpg",
+      "printed_page_number": 31,
+      "category": "SOURCE_PRINT_WORDING_HINDI",
+      "exact_problem": "Printed Hindi stem on page 31 reads 'सार्व उपादान प्रसारण' (same non-standard phrase as Q114, spelled 'उपादान' here).",
+      "what_is_readable": "Clearly printed as 'सार्व उपादान प्रसारण' on printed page 31.",
+      "what_is_uncertain": "None — preserved verbatim.",
+      "what_needs_human_checking": "Verify against printed page 31."
+    }
+  ]
+}

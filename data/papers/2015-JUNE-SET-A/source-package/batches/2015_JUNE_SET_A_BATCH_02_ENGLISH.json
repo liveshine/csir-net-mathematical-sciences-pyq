@@ -1,0 +1,1859 @@
+{
+  "metadata": {
+    "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+    "database_language": "en",
+    "exam_session": "June 2015",
+    "subject": "Mathematical Sciences",
+    "paper_set": "A",
+    "batch_number": 2,
+    "total_batches_planned": 3,
+    "paper_complete": false,
+    "counts": {
+      "source_images_processed": 10,
+      "printed_pages_identified": 10,
+      "total_questions": 43,
+      "complete_questions": 41,
+      "incomplete_questions": 2,
+      "questions_with_diagrams": 1,
+      "visual_assets_extracted": 2,
+      "unresolved_review_issues": 6
+    },
+    "cross_batch_notes": [
+      "2015-JUNE-A-Q074 English is completed in Batch 2 (printed page 20), resolving the Batch 1 missing boundary.",
+      "2015-JUNE-A-Q004 English is MISSING at Batch 2 boundary (expected on printed page 4 in Batch 3).",
+      "2015-JUNE-A-Q112 English is INCOMPLETE_AT_BATCH_BOUNDARY (partial stem on p. 28; expected to complete on p. 29 in Batch 3)."
+    ]
+  },
+  "questions": [
+    {
+      "id": "2015-JUNE-A-Q001",
+      "language": "en",
+      "original_question_number": 1,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'A'",
+      "subsection": null,
+      "question_text": "In each of the following groups of words is a hidden number, based on which you should arrange them in ascending order. Pick the right answer:\nA. Tinsel event\nB. Man in England\nC. Good height\nD. Last encounter",
+      "options": [
+        {
+          "label": "1",
+          "text": "A, B, C, D"
+        },
+        {
+          "label": "2",
+          "text": "C, B, D, A"
+        },
+        {
+          "label": "3",
+          "text": "A, C, D, B"
+        },
+        {
+          "label": "4",
+          "text": "C, D, B, A"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(2).jpg"
+      ],
+      "printed_page_numbers": [
+        3
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q002",
+      "language": "en",
+      "original_question_number": 2,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'A'",
+      "subsection": null,
+      "question_text": "Let $m$ and $n$ be two positive integers such that $m + n + mn = 118$ Then the value of $m + n$ is",
+      "options": [
+        {
+          "label": "1",
+          "text": "not uniquely determined"
+        },
+        {
+          "label": "2",
+          "text": "18"
+        },
+        {
+          "label": "3",
+          "text": "20"
+        },
+        {
+          "label": "4",
+          "text": "22"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(2).jpg"
+      ],
+      "printed_page_numbers": [
+        3
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q003",
+      "language": "en",
+      "original_question_number": 3,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'A'",
+      "subsection": null,
+      "question_text": "AB is the diameter of a circle. The chord CD is perpendicular to AB intersecting it at P. If $\\text{CP} = 2$ and $\\text{PB} = 1$, the radius of the circle is",
+      "options": [
+        {
+          "label": "1",
+          "text": "1"
+        },
+        {
+          "label": "2",
+          "text": "2.5"
+        },
+        {
+          "label": "3",
+          "text": "2"
+        },
+        {
+          "label": "4",
+          "text": "5"
+        }
+      ],
+      "visual_asset_ids": [
+        "2015-JUNE-A-Q003-FIG01.png"
+      ],
+      "source_image_filenames": [
+        "mathA_June2015(2).jpg"
+      ],
+      "printed_page_numbers": [
+        3
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q004",
+      "language": "en",
+      "original_question_number": 4,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'A'",
+      "subsection": null,
+      "question_text": null,
+      "options": null,
+      "visual_asset_ids": [],
+      "source_image_filenames": [],
+      "printed_page_numbers": [],
+      "completeness_status": "INCOMPLETE_AT_BATCH_BOUNDARY",
+      "transcription_status": "MISSING",
+      "review_issues": [
+        "REV-B2-001"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q074",
+      "language": "en",
+      "original_question_number": 74,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "Let $p_n(x) = x^n$ for $x \\in \\mathbb{R}$ and let $\\wp = \\text{span}\\{p_0, p_1, p_2, \\ldots\\}$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\wp$ is the vector space of all real valued continuous functions on $\\mathbb{R}$."
+        },
+        {
+          "label": "2",
+          "text": "$\\wp$ is a subspace of all real valued continuous functions on $\\mathbb{R}$."
+        },
+        {
+          "label": "3",
+          "text": "$\\{p_0, p_1, p_2, \\ldots\\}$ is a linearly independent set in the vector space of all continuous functions on $\\mathbb{R}$."
+        },
+        {
+          "label": "4",
+          "text": "Trigonometric functions belong to $\\wp$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(19).jpg"
+      ],
+      "printed_page_numbers": [
+        20
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B2-002"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null,
+      "resolves_batch_1_incomplete_record": true
+    },
+    {
+      "id": "2015-JUNE-A-Q075",
+      "language": "en",
+      "original_question_number": 75,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "Which of the following are subspaces of the vector space $\\mathbb{R}^3$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\{(x, y, z) : x + y = 0\\}.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\{(x, y, z) : x - y = 0\\}.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\{(x, y, z) : x + y = 1\\}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\{(x, y, z) : x - y = 1\\}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(19).jpg"
+      ],
+      "printed_page_numbers": [
+        20
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q076",
+      "language": "en",
+      "original_question_number": 76,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "Let $A$ be an invertible $4 \\times 4$ real matrix. Which of the following are NOT true?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\text{Rank } A = 4.$"
+        },
+        {
+          "label": "2",
+          "text": "For every vector $b \\in \\mathbb{R}^4$, $Ax = b$ has exactly one solution."
+        },
+        {
+          "label": "3",
+          "text": "$\\dim(\\text{nullspace } A) \\ge 1.$"
+        },
+        {
+          "label": "4",
+          "text": "$0$ is an eigenvalue of $A$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(19).jpg"
+      ],
+      "printed_page_numbers": [
+        20
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q077",
+      "language": "en",
+      "original_question_number": 77,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "Consider non-zero vector spaces $V_1, V_2, V_3, V_4$ and linear transformations $\\phi_1 : V_1 \\to V_2$, $\\phi_2 : V_2 \\to V_3$, $\\phi_3 : V_3 \\to V_4$ such that $\\text{Ker}(\\phi_1) = \\{0\\}$, $\\text{Range}(\\phi_1) = \\text{Ker}(\\phi_2)$, $\\text{Range}(\\phi_2) = \\text{Ker}(\\phi_3)$, $\\text{Range}(\\phi_3) = V_4$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\sum_{i=1}^{4} (-1)^i \\dim V_i = 0$"
+        },
+        {
+          "label": "2",
+          "text": "$\\sum_{i=2}^{4} (-1)^i \\dim V_i > 0.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\sum_{i=1}^{4} (-1)^i \\dim V_i < 0.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\sum_{i=1}^{4} (-1)^i \\dim V_i \\ne 0.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(19).jpg"
+      ],
+      "printed_page_numbers": [
+        20
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B2-003"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q078",
+      "language": "en",
+      "original_question_number": 78,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 1",
+      "question_text": "Let $\\underline{u}$ be a real $n \\times 1$ vector satisfying $\\underline{u}'\\underline{u} = 1$, where $\\underline{u}'$ is the transpose of $\\underline{u}$. Define $A = I - 2\\underline{u}\\underline{u}'$ where $I$ is the $n^{th}$ order identity matrix. Which of the following statements are true?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$A$ is singular."
+        },
+        {
+          "label": "2",
+          "text": "$A^2 = A.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\text{Trace}(A) = n - 2.$"
+        },
+        {
+          "label": "4",
+          "text": "$A^2 = I.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(19).jpg"
+      ],
+      "printed_page_numbers": [
+        20
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q079",
+      "language": "en",
+      "original_question_number": 79,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Let $f$ be an entire function. Which of the following statements are correct?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$f$ is constant if the range of $f$ is contained in a straight line."
+        },
+        {
+          "label": "2",
+          "text": "$f$ is constant if $f$ has uncountably many zeros."
+        },
+        {
+          "label": "3",
+          "text": "$f$ is constant if $f$ is bounded on $\\{z \\in \\mathbb{C} : \\text{Re}(z) \\le 0\\}$"
+        },
+        {
+          "label": "4",
+          "text": "$f$ is constant if the real part of $f$ is bounded."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(20).jpg"
+      ],
+      "printed_page_numbers": [
+        21
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q080",
+      "language": "en",
+      "original_question_number": 80,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Consider the following subsets of the complex plane: $\\Omega_1 = \\left\\{ C \\in \\mathbb{C} : \\begin{bmatrix} 1 & C \\\\ \\bar{C} & 1 \\end{bmatrix} \\text{ is non-negative definite (or equivalently positive semi - definite)} \\right\\}$. $\\Omega_2 = \\left\\{ C \\in \\mathbb{C} : \\begin{bmatrix} 1 & C & C \\\\ \\bar{C} & 1 & C \\\\ \\bar{C} & \\bar{C} & 1 \\end{bmatrix} \\text{ is non negative definite (or equivalently positive semi - definite)} \\right\\}$. Let $\\bar{D} = \\{z \\in \\mathbb{C} \\mid |z| \\le 1\\}$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\Omega_1 = \\bar{D}, \\Omega_2 = \\bar{D}.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\Omega_1 \\ne \\bar{D}, \\Omega_2 = \\bar{D}.$"
+        },
+        {
+          "label": "3",
+          "text": "$\\Omega_1 = \\bar{D}, \\Omega_2 \\ne \\bar{D}.$"
+        },
+        {
+          "label": "4",
+          "text": "$\\Omega_1 \\ne \\bar{D} \\Omega_2 \\ne \\bar{D}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(20).jpg"
+      ],
+      "printed_page_numbers": [
+        21
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B2-004"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q081",
+      "language": "en",
+      "original_question_number": 81,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Let $p$ be a polynomial in $1$-complex variable. Suppose all zeroes of $p$ are in the upper half plane $H = \\{z \\in \\mathbb{C} \\mid \\text{Im}(z) > 0\\}$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\text{Im} \\frac{p'(z)}{p(z)} > 0$ for $z \\in \\mathbb{R}$."
+        },
+        {
+          "label": "2",
+          "text": "$\\text{Re}\\, i \\frac{p'(z)}{p(z)} < 0$ for $z \\in \\mathbb{R}$."
+        },
+        {
+          "label": "3",
+          "text": "$\\text{Im} \\frac{p'(z)}{p(z)} > 0$ for $z \\in \\mathbb{C}$, with $\\text{Im}\\, z < 0$."
+        },
+        {
+          "label": "4",
+          "text": "$\\text{Im} \\frac{p'(z)}{p(z)} > 0$ for $z \\in \\mathbb{C}$, with $\\text{Im}\\, z > 0$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(20).jpg"
+      ],
+      "printed_page_numbers": [
+        21
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q082",
+      "language": "en",
+      "original_question_number": 82,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Let $f$ be an analytic function defined on the open unit disc in $\\mathbb{C}$. Then $f$ is constant if",
+      "options": [
+        {
+          "label": "1",
+          "text": "$f\\left(\\frac{1}{n}\\right) = 0$ for all $n \\ge 1$."
+        },
+        {
+          "label": "2",
+          "text": "$f(z) = 0$ for all $|z| = \\frac{1}{2}$."
+        },
+        {
+          "label": "3",
+          "text": "$f\\left(\\frac{1}{n^2}\\right) = 0$ for all $n \\ge 1$."
+        },
+        {
+          "label": "4",
+          "text": "$f(z) = 0$ for all $z \\in (-1, 1)$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(21).jpg"
+      ],
+      "printed_page_numbers": [
+        22
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q083",
+      "language": "en",
+      "original_question_number": 83,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Let $\\sigma : \\{1, 2, 3, 4, 5\\} \\to \\{1, 2, 3, 4, 5\\}$ be a permutation (one-to-one and onto function) such that $\\sigma^{-1}(j) \\le \\sigma(j) \\quad \\forall j, 1 \\le j \\le 5$. Then which of the following are true?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\sigma \\circ \\sigma(j) = j$ for all $j, \\quad 1 \\le j \\le 5$."
+        },
+        {
+          "label": "2",
+          "text": "$\\sigma^{-1}(j) = \\sigma(j)$ for all $j, \\quad 1 \\le j \\le 5$."
+        },
+        {
+          "label": "3",
+          "text": "The set $\\{k : \\sigma(k) \\ne k\\}$ has an even number of elements."
+        },
+        {
+          "label": "4",
+          "text": "The set $\\{k : \\sigma(k) = k\\}$ has an odd number of elements."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(21).jpg"
+      ],
+      "printed_page_numbers": [
+        22
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q084",
+      "language": "en",
+      "original_question_number": 84,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Which of the following primes satisfy the congruence $a^{24} \\equiv 6a + 2 \\pmod{13}$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "41"
+        },
+        {
+          "label": "2",
+          "text": "47"
+        },
+        {
+          "label": "3",
+          "text": "67"
+        },
+        {
+          "label": "4",
+          "text": "83"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(21).jpg"
+      ],
+      "printed_page_numbers": [
+        22
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q085",
+      "language": "en",
+      "original_question_number": 85,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "If $x, y$ and $z$ are elements of a group such that $xyz = 1$, then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$yzx = 1.$"
+        },
+        {
+          "label": "2",
+          "text": "$yxz = 1.$"
+        },
+        {
+          "label": "3",
+          "text": "$zxy = 1.$"
+        },
+        {
+          "label": "4",
+          "text": "$zyx = 1.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(21).jpg"
+      ],
+      "printed_page_numbers": [
+        22
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q086",
+      "language": "en",
+      "original_question_number": 86,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Which of the following cannot be the class equation of a group of order $10$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$1 + 1 + 1 + 2 + 5 = 10.$"
+        },
+        {
+          "label": "2",
+          "text": "$1 + 2 + 3 + 4 = 10.$"
+        },
+        {
+          "label": "3",
+          "text": "$1 + 2 + 2 + 5 = 10.$"
+        },
+        {
+          "label": "4",
+          "text": "$1 + 1 + 2 + 2 + 2 + 2 = 10.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(21).jpg"
+      ],
+      "printed_page_numbers": [
+        22
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q087",
+      "language": "en",
+      "original_question_number": 87,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Let $C([0, 1])$ be the ring of all real valued continuous functions on $[0, 1]$. Which of the following statements are true?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$C([0, 1])$ is an integral domain."
+        },
+        {
+          "label": "2",
+          "text": "The set of all functions vanishing at $0$ is a maximal ideal."
+        },
+        {
+          "label": "3",
+          "text": "The set of all functions vanishing at both $0$ and $1$ is a prime ideal."
+        },
+        {
+          "label": "4",
+          "text": "If $f \\in C([0, 1])$ is such that $(f(x))^n = 0$ for all $x \\in [0, 1]$ for some $n > 1$, then $f(x) = 0$ for all $x \\in [0, 1]$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(22).jpg"
+      ],
+      "printed_page_numbers": [
+        23
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q088",
+      "language": "en",
+      "original_question_number": 88,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Which of the following polynomials are irreducible in the ring $\\mathbb{Z}[x]$ of polynomials in one variable with integer coefficients?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$x^2 - 5.$"
+        },
+        {
+          "label": "2",
+          "text": "$1 + (x + 1) + (x + 1)^2 + (x + 1)^3 + (x + 1)^4.$"
+        },
+        {
+          "label": "3",
+          "text": "$1 + x + x^2 + x^3 + x^4.$"
+        },
+        {
+          "label": "4",
+          "text": "$1 + x + x^2 + x^3.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(22).jpg"
+      ],
+      "printed_page_numbers": [
+        23
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q089",
+      "language": "en",
+      "original_question_number": 89,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Determine which of the following polynomials are irreducible over the indicated rings.",
+      "options": [
+        {
+          "label": "1",
+          "text": "$x^5 - 3x^4 + 2x^3 - 5x + 8$ over $\\mathbb{R}$."
+        },
+        {
+          "label": "2",
+          "text": "$x^3 + 2x^2 + x + 1$ over $\\mathbb{Q}$."
+        },
+        {
+          "label": "3",
+          "text": "$x^3 + 3x^2 - 6x + 3$ over $\\mathbb{Z}$."
+        },
+        {
+          "label": "4",
+          "text": "$x^4 + x^2 + 1$ over $\\mathbb{Z}/2\\mathbb{Z}$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(22).jpg"
+      ],
+      "printed_page_numbers": [
+        23
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q090",
+      "language": "en",
+      "original_question_number": 90,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 2",
+      "question_text": "Consider the set $\\mathbb{Z}$ of integers, with the topology $\\tau$ in which a subset is closed if and only if it is empty, or $\\mathbb{Z}$, or finite. Which of the following statements are true?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\tau$ is the subspace topology induced from the usual topology on $\\mathbb{R}$."
+        },
+        {
+          "label": "2",
+          "text": "$\\mathbb{Z}$ is compact in the topology $\\tau$."
+        },
+        {
+          "label": "3",
+          "text": "$\\mathbb{Z}$ is Hausdorff in the topology $\\tau$."
+        },
+        {
+          "label": "4",
+          "text": "Every infinite subset of $\\mathbb{Z}$ is dense in the topology $\\tau$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(22).jpg"
+      ],
+      "printed_page_numbers": [
+        23
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q091",
+      "language": "en",
+      "original_question_number": 91,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "For the initial value problem $\\frac{dy}{dx} = y^2 + \\cos^2 x, \\quad x > 0$, $y(0) = 0$, The largest interval of existence of the solution predicted by Picard's theorem is:",
+      "options": [
+        {
+          "label": "1",
+          "text": "$[0, 1]$"
+        },
+        {
+          "label": "2",
+          "text": "$[0, 1/2]$"
+        },
+        {
+          "label": "3",
+          "text": "$[0, 1/3]$"
+        },
+        {
+          "label": "4",
+          "text": "$[0, 1/4]$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(22).jpg"
+      ],
+      "printed_page_numbers": [
+        23
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q092",
+      "language": "en",
+      "original_question_number": 92,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "For an arbitrary continuously differentiable function $f$, which of the following is a general solution of $z(px - qy) = y^2 - x^2$",
+      "options": [
+        {
+          "label": "1",
+          "text": "$x^2 + y^2 + z^2 = f(xy)$"
+        },
+        {
+          "label": "2",
+          "text": "$(x + y)^2 + z^2 = f(xy)$"
+        },
+        {
+          "label": "3",
+          "text": "$x^2 + y^2 + z^2 = f(y - x)$"
+        },
+        {
+          "label": "4",
+          "text": "$x^2 + y^2 + z^2 = f((x + y)^2 + z^2)$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(23).jpg"
+      ],
+      "printed_page_numbers": [
+        24
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q093",
+      "language": "en",
+      "original_question_number": 93,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "Let $P$ be a continuous function on $\\mathbb{R}$ and $W$ the Wronskian of two linearly independent solutions $y_1$ and $y_2$ of the ODE: $\\frac{d^2 y}{dx^2} + (1 + x^2)\\frac{dy}{dx} + P(x)y = 0, x \\in \\mathbb{R}$. Let $W(1) = a$, $W(2) = b$ and $W(3) = c$, then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$a < 0$ and $b > 0$"
+        },
+        {
+          "label": "2",
+          "text": "$a < b < c$ or $a > b > c$"
+        },
+        {
+          "label": "3",
+          "text": "$\\frac{a}{|a|} = \\frac{b}{|b|} = \\frac{c}{|c|}$"
+        },
+        {
+          "label": "4",
+          "text": "$0 < a < b$ and $b > c > 0$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(23).jpg"
+      ],
+      "printed_page_numbers": [
+        24
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q094",
+      "language": "en",
+      "original_question_number": 94,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The following numerical integration formula is exact for all polynomials of degree less than or equal to $3$",
+      "options": [
+        {
+          "label": "1",
+          "text": "Trapezoidal rule"
+        },
+        {
+          "label": "2",
+          "text": "Simpson's $\\frac{1}{3}rd$ rule"
+        },
+        {
+          "label": "3",
+          "text": "Simpson's $\\frac{3}{8}th$ rule"
+        },
+        {
+          "label": "4",
+          "text": "Gauss-Legendre 2 point formula"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(23).jpg"
+      ],
+      "printed_page_numbers": [
+        24
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q095",
+      "language": "en",
+      "original_question_number": 95,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "A particle of mass $m$ is constrained to move on the surface of a cylinder $x^2 + y^2 = a^2$ under the influence of a force directed towards the origin and proportional to the distance of the particle from the origin. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "the angular momentum about z-axis is constant"
+        },
+        {
+          "label": "2",
+          "text": "the angular momentum about z-axis is not constant"
+        },
+        {
+          "label": "3",
+          "text": "the motion is simple harmonic in z-direction"
+        },
+        {
+          "label": "4",
+          "text": "the motion is not simple harmonic in z-direction"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(23).jpg"
+      ],
+      "printed_page_numbers": [
+        24
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q096",
+      "language": "en",
+      "original_question_number": 96,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The critical point of the system $\\frac{dx}{dt} = -4x - y, \\quad \\frac{dy}{dt} = x - 2y$ is an",
+      "options": [
+        {
+          "label": "1",
+          "text": "asymptotically stable node"
+        },
+        {
+          "label": "2",
+          "text": "unstable node"
+        },
+        {
+          "label": "3",
+          "text": "asymptotically stable spiral"
+        },
+        {
+          "label": "4",
+          "text": "unstable spiral"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(23).jpg",
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        24,
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q097",
+      "language": "en",
+      "original_question_number": 97,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The function $G(x, \\zeta) = \\begin{cases} a + b \\log \\zeta, & 0 < x \\le \\zeta \\\\ c + d \\log x, & \\zeta \\le x \\le 1 \\end{cases}$ is a Green's function for $xy'' + y' = 0$, subject to $y$ being bounded as $x \\to 0$ and $y(1) = y'(1)$, if",
+      "options": [
+        {
+          "label": "1",
+          "text": "$a = 1, \\; b = 1, \\; c = 1, \\; d = 1$"
+        },
+        {
+          "label": "2",
+          "text": "$a = 1, \\; b = 0, \\; c = 1, \\; d = 0$"
+        },
+        {
+          "label": "3",
+          "text": "$a = 0, \\; b = 1, \\; c = 0, \\; d = 1$"
+        },
+        {
+          "label": "4",
+          "text": "$a = 0, \\; b = 0, \\; c = 0, \\; d = 0$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q098",
+      "language": "en",
+      "original_question_number": 98,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "For the integral equation $y(x) = 1 + x^3 + \\int_{0}^{x} K(x, t)y(t)dt$ with kernel $K(x, t) = 2^{x-t}$, the iterated kernel $K_3(x, t)$ is",
+      "options": [
+        {
+          "label": "1",
+          "text": "$2^{x-t}(x - t)^2$"
+        },
+        {
+          "label": "2",
+          "text": "$2^{x-t}(x - t)^3$"
+        },
+        {
+          "label": "3",
+          "text": "$2^{x-t-1}(x - t)^2$"
+        },
+        {
+          "label": "4",
+          "text": "$2^{x-t-1}(x - t)^3$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q099",
+      "language": "en",
+      "original_question_number": 99,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The extremal of the functional $I = \\int_{0}^{x_1} y^2 (y')^2 dx$ that passes through $(0, 0)$ and $(x_1, y_1)$ is",
+      "options": [
+        {
+          "label": "1",
+          "text": "a constant function"
+        },
+        {
+          "label": "2",
+          "text": "a linear function of $x$"
+        },
+        {
+          "label": "3",
+          "text": "part of a parabola"
+        },
+        {
+          "label": "4",
+          "text": "part of an ellipse"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q100",
+      "language": "en",
+      "original_question_number": 100,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The extremal of the functional $\\int_{0}^{\\alpha} (y'^2 - y^2)dx$ that passes through $(0, 0)$ and $(\\alpha, 0)$ has a",
+      "options": [
+        {
+          "label": "1",
+          "text": "weak minimum if $\\alpha < \\pi$"
+        },
+        {
+          "label": "2",
+          "text": "strong minimum if $\\alpha < \\pi$"
+        },
+        {
+          "label": "3",
+          "text": "weak minimum if $\\alpha > \\pi$"
+        },
+        {
+          "label": "4",
+          "text": "strong minimum if $\\alpha > \\pi$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q101",
+      "language": "en",
+      "original_question_number": 101,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "The second order partial differential equation $u_{xx} + x\\, u_{yy} = 0$ is",
+      "options": [
+        {
+          "label": "1",
+          "text": "elliptic for $x > 0$"
+        },
+        {
+          "label": "2",
+          "text": "hyperbolic for $x > 0$"
+        },
+        {
+          "label": "3",
+          "text": "elliptic for $x < 0$"
+        },
+        {
+          "label": "4",
+          "text": "hyperbolic for $x < 0$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(24).jpg"
+      ],
+      "printed_page_numbers": [
+        25
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q102",
+      "language": "en",
+      "original_question_number": 102,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 3",
+      "question_text": "Which of the following are complete integrals of the partial differential equation $pqx + yq^2 = 1$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$z = \\frac{x}{a} + \\frac{ay}{x} + b$"
+        },
+        {
+          "label": "2",
+          "text": "$z = \\frac{x}{b} + \\frac{ay}{x} + b$"
+        },
+        {
+          "label": "3",
+          "text": "$z^2 = 4(ax + y) + b$"
+        },
+        {
+          "label": "4",
+          "text": "$(z - b)^2 = 4(ax + y)$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(25).jpg"
+      ],
+      "printed_page_numbers": [
+        26
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q103",
+      "language": "en",
+      "original_question_number": 103,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Let $X$ and $Y$ be independent normal random variables with mean $0$ and variance $1$. Let the characteristic function of $XY$ be denoted by $\\varphi$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\varphi(2) = 1/2.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\varphi$ is an even function."
+        },
+        {
+          "label": "3",
+          "text": "$\\varphi(t)\\varphi\\left(\\frac{1}{t}\\right) = |t|$ for all $t \\ne 0$."
+        },
+        {
+          "label": "4",
+          "text": "$\\varphi(t) = E(e^{-t^2 Y^2 / 2}).$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(25).jpg"
+      ],
+      "printed_page_numbers": [
+        26
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q104",
+      "language": "en",
+      "original_question_number": 104,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Let $X$ and $Y$ be random variables with joint cumulative distribution function $F(x, y)$. Then which of the following conditions are sufficient for $(x, y) \\in \\mathbb{R}^2$ to be a point of continuity of $F$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$P(X = x, Y = y) = 0.$"
+        },
+        {
+          "label": "2",
+          "text": "Either $P(X = x) = 0$ or $P(Y = y) = 0.$"
+        },
+        {
+          "label": "3",
+          "text": "$P(X = x) = 0$ and $P(Y = y) = 0.$"
+        },
+        {
+          "label": "4",
+          "text": "$P(X = x, Y \\le y) = 0$ and $P(X \\le x, Y = y) = 0.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(25).jpg"
+      ],
+      "printed_page_numbers": [
+        26
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q105",
+      "language": "en",
+      "original_question_number": 105,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Suppose $X_1, X_2, \\cdots$ are independent random variables. Assume that $X_1, X_3, \\cdots$ are identically distributed with mean $\\mu_1$ and variance $\\sigma_1^2$, while $X_2, X_4, \\cdots$ are identically distributed with mean $\\mu_2$ variance $\\sigma_2^2$. Let $S_n = X_1 + X_2 + \\cdots + X_n$. Then $\\frac{S_n - a_n}{b_n}$ converges in distribution to $N(0, 1)$ if",
+      "options": [
+        {
+          "label": "1",
+          "text": "$a_n = \\frac{n(\\mu_1 + \\mu_2)}{2}$ and $b_n = \\sqrt{n}\\sqrt{\\frac{\\sigma_1^2 + \\sigma_2^2}{2}}.$"
+        },
+        {
+          "label": "2",
+          "text": "$a_n = \\frac{n(\\mu_1 + \\mu_2)}{2}$ and $b_n = \\frac{n(\\sigma_1 + \\sigma_2)}{2}.$"
+        },
+        {
+          "label": "3",
+          "text": "$a_n = n(\\mu_1 + \\mu_2)$ and $b_n = \\sqrt{n}\\frac{(\\sigma_1 + \\sigma_2)}{2}.$"
+        },
+        {
+          "label": "4",
+          "text": "$a_n = n(\\mu_1 + \\mu_2)$ and $b_n = \\sqrt{n}\\sqrt{\\frac{\\sigma_1^2 + \\sigma_2^2}{2}}.$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(25).jpg"
+      ],
+      "printed_page_numbers": [
+        26
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B2-011"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q106",
+      "language": "en",
+      "original_question_number": 106,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Let $(X, Y)$ have the joint discrete distribution such that $X \\mid Y = y \\sim \\text{Binomial}(y, 0.5)$ and $Y \\sim \\text{Poisson}(\\lambda), \\lambda > 0$, where $\\lambda$ is an unknown parameter. Let $T = T(X, Y)$ be any unbiased estimator of $\\lambda$. Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\text{Var}(T) \\le \\text{Var}(Y)$ for all $\\lambda$."
+        },
+        {
+          "label": "2",
+          "text": "$\\text{Var}(T) \\ge \\text{Var}(Y)$ for all $\\lambda$."
+        },
+        {
+          "label": "3",
+          "text": "$\\text{Var}(T) \\ge \\lambda$ for all $\\lambda$."
+        },
+        {
+          "label": "4",
+          "text": "$\\text{Var}(T) = \\text{Var}(Y)$ for all $\\lambda$."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(26).jpg"
+      ],
+      "printed_page_numbers": [
+        27
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q107",
+      "language": "en",
+      "original_question_number": 107,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Consider a Markov Chain with state space $S = \\{0, 1, 2, 3\\}$ and with transition probability matrix $P$ given by $P = \\begin{array}{c|cccc} & 0 & 1 & 2 & 3 \\\\ \\hline 0 & 2/3 & 0 & 1/3 & 0 \\\\ 1 & 1 & 0 & 0 & 0 \\\\ 2 & 1/2 & 0 & 1/2 & 0 \\\\ 3 & 1/4 & 1/4 & 1/4 & 1/4 \\end{array}$ Then",
+      "options": [
+        {
+          "label": "1",
+          "text": "1 is a recurrent state."
+        },
+        {
+          "label": "2",
+          "text": "0 is a recurrent state."
+        },
+        {
+          "label": "3",
+          "text": "3 is a recurrent state."
+        },
+        {
+          "label": "4",
+          "text": "2 is a recurrent state."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(26).jpg"
+      ],
+      "printed_page_numbers": [
+        27
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q108",
+      "language": "en",
+      "original_question_number": 108,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Let $X_1$ and $X_2$ be independent and identically distributed normal random variables with mean $0$ and variance $1$. Let $U_1$ and $U_2$ be independent and identically distributed $U(0, 1)$ random variables, independent of $X_1, X_2$. Define $Z = \\frac{X_1 U_1 + X_2 U_2}{\\sqrt{U_1^2 + U_2^2}}$. Then,",
+      "options": [
+        {
+          "label": "1",
+          "text": "$E(Z) = 0.$"
+        },
+        {
+          "label": "2",
+          "text": "$\\text{Var}(Z) = 1.$"
+        },
+        {
+          "label": "3",
+          "text": "$Z$ is standard Cauchy."
+        },
+        {
+          "label": "4",
+          "text": "$Z \\sim N(0, 1)$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(26).jpg"
+      ],
+      "printed_page_numbers": [
+        27
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q109",
+      "language": "en",
+      "original_question_number": 109,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Consider a sample of size one, say $X$, from a population with pdf $f_\\theta(x) = \\frac{2}{\\theta^2}(x - \\theta) \\quad \\theta \\le x \\le 2\\theta, \\theta > 0$; $= 0 \\quad \\text{otherwise}$ Which of the following is/are confidence interval(s) for $\\theta$ with confidence coefficient $1 - \\alpha$?",
+      "options": [
+        {
+          "label": "1",
+          "text": "$\\left[\\frac{X}{2}, \\frac{X}{1+\\sqrt{\\alpha}}\\right].$"
+        },
+        {
+          "label": "2",
+          "text": "$\\left[\\frac{X}{1+\\sqrt{1-\\frac{\\alpha}{2}}}, \\frac{X}{1+\\sqrt{\\frac{\\alpha}{2}}}\\right].$"
+        },
+        {
+          "label": "3",
+          "text": "$\\left[\\frac{X}{1+\\sqrt{1-\\alpha}}, X\\right].$"
+        },
+        {
+          "label": "4",
+          "text": "$\\left[\\frac{X}{1+\\sqrt{1-\\frac{\\alpha}{4}}}, \\frac{X}{1+\\sqrt{\\frac{3\\alpha}{4}}}\\right].$"
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(26).jpg",
+        "mathA_June2015(27).jpg"
+      ],
+      "printed_page_numbers": [
+        27,
+        28
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q110",
+      "language": "en",
+      "original_question_number": 110,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Suppose $X$ has density $f(x \\mid \\theta) = \\frac{1}{\\theta} e^{-x/\\theta}, x > 0$ where $\\theta > 0$ is unknown. Define $Y$ as follows: $Y = k$ if $k \\le X < k + 1, \\quad k = 0, 1, 2, \\cdots$ Then the distribution of $Y$ is",
+      "options": [
+        {
+          "label": "1",
+          "text": "normal."
+        },
+        {
+          "label": "2",
+          "text": "binomial."
+        },
+        {
+          "label": "3",
+          "text": "Poisson."
+        },
+        {
+          "label": "4",
+          "text": "geometric."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(27).jpg"
+      ],
+      "printed_page_numbers": [
+        28
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q111",
+      "language": "en",
+      "original_question_number": 111,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "Consider the pdf $f(x; \\theta, \\sigma) = \\frac{0.9}{\\sigma}\\varphi\\left(\\frac{x - \\theta}{\\sigma}\\right) + 0.1\\,\\varphi(x - \\theta)$, where $-\\infty < \\theta < \\infty$ and $\\sigma > 0$ are unknown parameters and $\\varphi$ denotes the pdf of $N(0, 1)$. Let $X_1, X_2, \\cdots, X_n$ be a random sample from this probability distribution. Then which of the following is (are) correct?",
+      "options": [
+        {
+          "label": "1",
+          "text": "This model is not parametric."
+        },
+        {
+          "label": "2",
+          "text": "Method of moments estimators for $\\theta$ and $\\sigma$ exist."
+        },
+        {
+          "label": "3",
+          "text": "An unbiased estimator of $\\theta$ exists."
+        },
+        {
+          "label": "4",
+          "text": "Consistent estimators of $\\theta$ do not exist."
+        }
+      ],
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(27).jpg"
+      ],
+      "printed_page_numbers": [
+        28
+      ],
+      "completeness_status": "COMPLETE",
+      "transcription_status": "TRANSCRIBED_UNVERIFIED",
+      "review_issues": [],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    },
+    {
+      "id": "2015-JUNE-A-Q112",
+      "language": "en",
+      "original_question_number": 112,
+      "exam_session": "June 2015",
+      "subject": "Mathematical Sciences",
+      "paper_set": "A",
+      "section": "PART 'C'",
+      "subsection": "UNIT - 4",
+      "question_text": "To check whether a premium version of petrol gives better fuel efficiency, a random sample of $10$ cars of a single model were tested with both premium and standard petrol. Let the mileages obtained be denoted by $(X_1, Y_1), \\cdots, (X_{10}, Y_{10})$, where $X_i$ denotes the mileage from standard and $Y_i$ from the premium for the $i^{th}$ car. We want to test $H_0$: There is no difference in fuel efficiency between the two versions of petrol Versus $H_1$: Premium petrol gives better fuel efficiency",
+      "options": null,
+      "visual_asset_ids": [],
+      "source_image_filenames": [
+        "mathA_June2015(27).jpg"
+      ],
+      "printed_page_numbers": [
+        28
+      ],
+      "completeness_status": "INCOMPLETE_AT_BATCH_BOUNDARY",
+      "transcription_status": "NEEDS_HUMAN_REVIEW",
+      "review_issues": [
+        "REV-B2-015"
+      ],
+      "answer": null,
+      "answer_source": null,
+      "solution": null,
+      "solution_source": null
+    }
+  ]
+}
