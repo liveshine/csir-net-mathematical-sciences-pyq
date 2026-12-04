@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230" role="img" aria-label="Diode and resistor circuit diagram with V_input and V_output">
+  <title>Diode and resistor circuit diagram with V_input and V_output</title>
+  <rect x="0.75" y="0.75" width="398.5" height="228.5" rx="12" fill="#ffffff" stroke="#dde3ef" stroke-width="1.5" />
+
+  <!-- Wires -->
+  <line x1="74" y1="54" x2="162" y2="54" stroke="#172033" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="212" y1="54" x2="296" y2="54" stroke="#172033" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="74" y1="184" x2="296" y2="184" stroke="#172033" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="296" y1="54" x2="296" y2="82" stroke="#172033" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="296" y1="156" x2="296" y2="184" stroke="#172033" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Diode (triangle pointing right + cathode bar) -->
+  <polygon points="162,32 162,76 210,54" fill="#eef2ff" stroke="#345be8" stroke-width="2.6" stroke-linejoin="round" />
+  <line x1="212" y1="30" x2="212" y2="78" stroke="#345be8" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Vertical zig-zag resistor -->
+  <polyline points="296,82 285,89 307,100 285,112 307,124 285,136 307,147 296,156" fill="none" stroke="#345be8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Terminal dots -->
+  <circle cx="74" cy="54" r="4.5" fill="#172033" />
+  <circle cx="74" cy="184" r="4.5" fill="#172033" />
+  <circle cx="296" cy="54" r="4.5" fill="#172033" />
+  <circle cx="296" cy="184" r="4.5" fill="#172033" />
+
+  <!-- Labels -->
+  <text x="64" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" font-weight="700" fill="#172033">V<tspan font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-style="normal" font-weight="600" font-size="13" dy="4">input</tspan></text>
+  <text x="348" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" font-weight="700" fill="#172033">V<tspan font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-style="normal" font-weight="600" font-size="13" dy="4">output</tspan></text>
+
+</svg>

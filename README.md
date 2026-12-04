@@ -10,12 +10,21 @@ A mobile-first React/Vite starter project built around the supplied **CSIR NET M
 - Part A and B single-select controls; Part C multi-select controls.
 - Part/Unit navigation and question palette.
 - 180-minute timer, sourced from the paper's front-page instructions.
-- Attempt limits sourced from the paper: Part A 15, Part B 25, Part C 20.
+- Attempt-limit tracking sourced from the paper: Part A 15, Part B 25, Part C 20 (`FIRST_N_EVALUATED`: answers beyond the limit are recorded and warned rather than hard-blocked or silently discarded; see [Attempt-limit policy](#attempt-limit-policy) below).
 - Mark for Review, Clear Response, Previous / Next, submit summary.
-- Responses and timer start are stored in this browser's `localStorage`.
+- Responses, review marks, and original timer deadline are stored in this browser's `localStorage` under a paper-specific key (`csir-ms-2011-june-attempt-v1`).
 - KaTeX rendering for inline and display mathematics.
 - Original extracted PNG visual assets loaded from `public/assets/`.
 - No answer key, correct-answer flags, or fabricated score.
+
+## Attempt-limit policy
+
+`RULE-02` in `public/data/CSIR-MS-2011-JUNE-MASTER.json` states:
+
+> Maximum questions to answer: 15 from Part 'A', 25 from Part 'B', and 20 from Part 'C'. If more than required are answered, only first 15, 25, and 20 questions respectively will be evaluated.
+
+- **Recorded behavior:** The app displays live attempted and remaining counts per part and warns when a section exceeds its limit, without blocking or silently discarding extra responses.
+- **Documented source ambiguity:** The supplied booklet rule (`over_attempt_policy: "FIRST_N_EVALUATED"`) does not explicitly define whether "first N" is determined by printed booklet question order or chronological response-entry order. Because the source does not establish that detail and the official answer key is unavailable, the app preserves all recorded responses without discarding any or assuming an evaluation ordering.
 
 ## Run locally
 
@@ -33,7 +42,7 @@ npm run build
 npm run preview
 ```
 
-Run the automated data/logic checks:
+Run the automated data integrity, unit, and React integration tests:
 
 ```bash
 npm test
@@ -44,6 +53,7 @@ npm test
 ```text
 src/
   App.jsx                  Main practice interface and session state
+  App.test.jsx             React integration tests (persistence, navigation, answers)
   main.jsx                 React entry point
   styles.css               Responsive mobile-first styling
   components/
@@ -51,17 +61,19 @@ src/
     QuestionPalette.jsx    Question navigation palette
     VisualAsset.jsx        Linked question/option PNGs
   lib/
-    exam.js                Attempt-limit and session helpers
-    exam.test.js           Data contract and behavior tests
+    exam.js                Attempt-limit, filtering, and persistence helpers
+    exam.test.js           Data contract and unit tests
+scripts/
+  check-data.mjs           Dataset, visual asset, and rule verification script
 public/
   data/                    Served master JSON (canonical source copy)
   assets/                  24 extracted PNG assets
- database/
+database/
   schema.sql               Supplied PostgreSQL schema
   seed-june-2011.sql       Supplied PostgreSQL seed data
   master.schema.json       Supplied JSON Schema
- source-package/            Original Gemini complete-package contents
- docs/                      Data status and handoff documentation
+source-package/            Original Gemini complete-package contents
+docs/                      Data status and handoff documentation
 ```
 
 ## Database status

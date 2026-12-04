@@ -4,10 +4,15 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite --port 3000 --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node scripts/check-data.mjs"
+    "test": "node scripts/check-data.mjs && vitest run",
+    "test:data": "node scripts/check-data.mjs",
+    "test:unit": "vitest run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",
@@ -17,5 +22,9 @@
     "react-dom": "^18.3.1",
     "vite": "^6.0.7"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.4"
+  }
 }

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 248" width="640" height="248" role="img" aria-label="Three flasks (A), (B), and (C) with equal base diameter and equal initial water height">
+  <title>Three flasks (A), (B), and (C) with equal base diameter and equal initial water height</title>
+  <rect x="0.75" y="0.75" width="638.5" height="246.5" rx="12" fill="#ffffff" stroke="#dde3ef" stroke-width="1.5" />
+
+
+  <defs>
+    <pattern id="water-lines" width="16" height="10" patternUnits="userSpaceOnUse">
+      <rect width="16" height="10" fill="#dbe7ff" />
+      <line x1="2" y1="5" x2="10" y2="5" stroke="#345be8" stroke-opacity="0.22" stroke-width="1.2" stroke-linecap="round" />
+    </pattern>
+  </defs>
+  <!-- Dashed equal-height guide -->
+  <line x1="34" y1="74" x2="606" y2="74" stroke="#dde3ef" stroke-width="1.1" stroke-dasharray="5 5" />
+
+  <!-- Flask (A) -->
+  <polygon points="50,74 166,74 166,178 50,178" fill="url(#water-lines)" />
+  <line x1="50" y1="74" x2="166" y2="74" stroke="#345be8" stroke-width="2" />
+  <polyline points="50,38 50,178 166,178 166,38" fill="none" stroke="#172033" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <line x1="104" y1="178" x2="112" y2="178" stroke="#ffffff" stroke-width="3.2" />
+  <path d="M 108 180 C 104.5 185, 104.5 189, 108 189 C 111.5 189, 111.5 185, 108 180 Z" fill="#345be8" />
+  <text x="108" y="220" text-anchor="middle" font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#172033">(A)</text>
+
+  <!-- Flask (B) -->
+  <polygon points="285.3,74 350.7,74 376,178 260,178" fill="url(#water-lines)" />
+  <line x1="285.3" y1="74" x2="350.7" y2="74" stroke="#345be8" stroke-width="2" />
+  <polyline points="294,38 260,178 376,178 342,38" fill="none" stroke="#172033" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <line x1="314" y1="178" x2="322" y2="178" stroke="#ffffff" stroke-width="3.2" />
+  <path d="M 318 180 C 314.5 185, 314.5 189, 318 189 C 321.5 189, 321.5 185, 318 180 Z" fill="#345be8" />
+  <text x="318" y="220" text-anchor="middle" font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#172033">(B)</text>
+
+  <!-- Flask (C) -->
+  <polygon points="451.4,74 604.6,74 586,178 470,178" fill="url(#water-lines)" />
+  <line x1="451.4" y1="74" x2="604.6" y2="74" stroke="#345be8" stroke-width="2" />
+  <polyline points="445,38 470,178 586,178 611,38" fill="none" stroke="#172033" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <line x1="524" y1="178" x2="532" y2="178" stroke="#ffffff" stroke-width="3.2" />
+  <path d="M 528 180 C 524.5 185, 524.5 189, 528 189 C 531.5 189, 531.5 185, 528 180 Z" fill="#345be8" />
+  <text x="528" y="220" text-anchor="middle" font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#172033">(C)</text>
+
+</svg>

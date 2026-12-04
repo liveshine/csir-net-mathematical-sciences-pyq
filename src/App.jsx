@@ -1,16 +1,30 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  AlertCircle, ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2,
+  AlertCircle, ArrowLeft, ArrowRight, BookOpen, CheckCircle2,
   ChevronDown, Clock3, Flag, Info, ListChecks, RotateCcw, Save,
-  Send, ShieldAlert, TimerReset, X,
+  Send, ShieldAlert, X,
 } from 'lucide-react';
 import MathText from './components/MathText.jsx';
 import QuestionPalette from './components/QuestionPalette.jsx';
 import VisualAsset from './components/VisualAsset.jsx';
 import {
-  STORAGE_KEY, canAttemptQuestion, countAttemptsByGroup, formatRemaining,
-  getAttemptedIds, getSectionLimit, hydrateAttempt, questionIsMultiple,
-  sectionGroup, updateAnswerValue,
+  DEFAULT_PAPER_ID,
+  canAttemptQuestion,
+  clearSavedAttempt,
+  createFreshAttempt,
+  filterQuestions,
+  formatRemaining,
+  getAttemptedIds,
+  getFilterForQuestion,
+  getPartCUnits,
+  getRemainingSeconds,
+  getSectionAttemptStatus,
+  isAnswerPresent,
+  loadSavedAttempt,
+  questionIsMultiple,
+  saveAttempt,
+  sectionGroup,
+  updateAnswerValue,
 } from './lib/exam.js';
 
 const DATA_URL = '/data/CSIR-MS-2011-JUNE-MASTER.json';
@@ -26,8 +40,7 @@ function getQuestionSourceLabel(question) {
 }
 
 function getAttemptStatus(question, answers, review) {
-  const value = answers[question.question_id];
-  const answered = Array.isArray(value) ? value.length > 0 : value !== undefined && value !== null && value !== '';
+  const answered = isAnswerPresent(answers[question.question_id]);
   if (review.includes(question.question_id) && answered) return 'Answered · review';
   if (review.includes(question.question_id)) return 'Marked for review';
   if (answered) return 'Answered';
@@ -54,15 +67,19 @@ function MathOption({ option, question, selected, onToggle, visualAsset }) {
   );
 }
 
-function Summary({ questions, attempt, onRestart }) {
+function Summary({ questions, rules, attempt, onRestart }) {
   const answers = attempt.answers ?? {};
   const review = attempt.review ?? [];
   const attemptedIds = new Set(getAttemptedIds(answers));
-  const counts = countAttemptsByGroup(questions, answers);
   const totalAnswered = attemptedIds.size;
   const unanswered = questions.length - totalAnswered;
   const marked = review.length;
   const submittedAt = attempt.submittedAt ? new Date(attempt.submittedAt).toLocaleString() : 'Not recorded';
+  const groupStatuses = ['PART A', 'PART B', 'PART C'].map((group) => (
+    getSectionAttemptStatus(group, questions, answers, rules)
+  ));
+  const hasOverLimit = groupStatuses.some((item) => item.exceedsLimit);
+
   return (
     <div className="summary-screen">
       <div className="summary-card">
@@ -76,12 +93,25 @@ function Summary({ questions, attempt, onRestart }) {
           <div><strong>{marked}</strong><span>Marked for review</span></div>
         </div>
         <div className="summary-table">
-          {['PART A', 'PART B', 'PART C'].map((group) => (
-            <div className="summary-row" key={group}>
-              <span>{group}</span><strong>{counts[group]} attempted / {getSectionLimit(group, [])} allowed</strong>
+          {groupStatuses.map((status) => (
+            <div className="summary-row" key={status.group}>
+              <span>{status.group}</span>
+              <strong className={status.exceedsLimit ? 'text-warning' : ''}>
+                {status.attempted} attempted / {status.limit} max evaluated
+                {status.exceedsLimit ? ` (${status.overLimit} over)` : ''}
+              </strong>
             </div>
           ))}
         </div>
+        {hasOverLimit && (
+          <div className="review-warning summary-overlimit" role="note">
+            <AlertCircle size={17} />
+            <div>
+              <strong>Over-attempt booklet rule applies</strong>
+              <p>Per the June 2011 booklet instructions, if more than the required number of questions are answered, only the first 15 (Part A), 25 (Part B), and 20 (Part C) will be evaluated. The source booklet does not specify evaluation ordering beyond that wording, so all recorded responses are preserved here without discarding any.</p>
+            </div>
+          </div>
+        )}
         <div className="summary-note"><Info size={17} /><span>Official answer key unavailable. This is an attempt report, not a marks report.</span></div>
         <p className="fineprint">Submitted: {submittedAt}</p>
         <div className="summary-actions">
@@ -96,6 +126,7 @@ export default function App() {
   const [paper, setPaper] = useState(null);
   const [loadError, setLoadError] = useState('');
   const [loading, setLoading] = useState(true);
+  const [hydratedPaperId, setHydratedPaperId] = useState(null);
   const [attempt, setAttempt] = useState(null);
   const [activeFilter, setActiveFilter] = useState('PART A');
   const [currentId, setCurrentId] = useState(null);
@@ -105,6 +136,20 @@ export default function App() {
   const [showRules, setShowRules] = useState(false);
   const [showReferences, setShowReferences] = useState(false);
   const [showPalette, setShowPalette] = useState(false);
+  const toastTimerRef = useRef(null);
+
+  function showToastMessage(message, durationMs = 4500) {
+    setToast(message);
+    if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = window.setTimeout(() => {
+      setToast('');
+      toastTimerRef.current = null;
+    }, durationMs);
+  }
+
+  useEffect(() => () => {
+    if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
+  }, []);
 
   useEffect(() => {
     let mounted = true;
@@ -115,22 +160,23 @@ export default function App() {
       })
       .then((data) => {
         if (!mounted) return;
+        const paperId = data.paper?.paper_id ?? DEFAULT_PAPER_ID;
+        const duration = data.paper?.duration_minutes ?? 180;
+        const { attempt: restored, status } = loadSavedAttempt(window.localStorage, paperId, duration);
+
         setPaper(data);
         setCurrentId(data.questions?.[0]?.question_id ?? null);
-        const stored = localStorage.getItem(STORAGE_KEY);
-        if (stored) {
-          try {
-            const duration = data.paper?.duration_minutes ?? 180;
-            const restored = hydrateAttempt(JSON.parse(stored), duration);
-            if (restored) {
-              setAttempt(restored);
-              const elapsed = Math.max(0, Date.now() - restored.startAt);
-              setRemaining(Math.max(0, duration * 60 - Math.floor(elapsed / 1000)));
-            }
-          } catch {
-            localStorage.removeItem(STORAGE_KEY);
+        if (restored) {
+          setAttempt(restored);
+          setRemaining(getRemainingSeconds(restored, duration));
+        } else {
+          setAttempt(null);
+          setRemaining(duration * 60);
+          if (status === 'corrupted') {
+            showToastMessage('Saved session data was unreadable and has been reset.');
           }
         }
+        setHydratedPaperId(paperId);
       })
       .catch((error) => mounted && setLoadError(error.message))
       .finally(() => mounted && setLoading(false));
@@ -139,91 +185,142 @@ export default function App() {
 
   useEffect(() => {
     if (!attempt || attempt.submitted) return undefined;
-    const duration = (paper?.paper?.duration_minutes ?? 180) * 60;
+    const duration = paper?.paper?.duration_minutes ?? 180;
     const update = () => {
-      const elapsed = Math.floor((Date.now() - attempt.startAt) / 1000);
-      const next = Math.max(0, duration - elapsed);
+      const next = getRemainingSeconds(attempt, duration);
       setRemaining(next);
       if (next <= 0) {
-        setAttempt((prev) => prev ? { ...prev, submitted: true, submittedAt: Date.now() } : prev);
+        setAttempt((prev) => (prev && !prev.submitted
+          ? { ...prev, submitted: true, submittedAt: prev.submittedAt ?? prev.deadline ?? Date.now() }
+          : prev));
       }
     };
     update();
     const timer = window.setInterval(update, 1000);
     return () => window.clearInterval(timer);
-  }, [attempt?.startAt, attempt?.submitted, paper]);
+  }, [attempt?.startAt, attempt?.deadline, attempt?.submitted, paper]);
 
   useEffect(() => {
-    if (attempt) localStorage.setItem(STORAGE_KEY, JSON.stringify(attempt));
-    else localStorage.removeItem(STORAGE_KEY);
-  }, [attempt]);
+    if (!hydratedPaperId || !attempt) return;
+    saveAttempt(window.localStorage, hydratedPaperId, attempt);
+  }, [attempt, hydratedPaperId]);
 
+  useEffect(() => {
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        if (showSubmit) setShowSubmit(false);
+        else if (showPalette) setShowPalette(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [showSubmit, showPalette]);
+
+  const paperId = paper?.paper?.paper_id ?? DEFAULT_PAPER_ID;
   const questions = paper?.questions ?? [];
   const rules = paper?.exam_rules ?? [];
-  const assetById = useMemo(() => new Map((paper?.visual_assets ?? []).map((asset) => [asset.asset_id, asset])), [paper]);
-  const currentQuestion = useMemo(() => questions.find((question) => question.question_id === currentId) ?? questions[0], [questions, currentId]);
-  const visibleQuestions = useMemo(() => questions.filter((question) => {
-    if (activeFilter === 'PART C') return question.section === 'PART C';
-    if (activeFilter === 'PART A' || activeFilter === 'PART B') return question.section === activeFilter;
-    return question.section === activeFilter;
-  }), [questions, activeFilter]);
+  const partCUnits = useMemo(() => getPartCUnits(paper), [paper]);
+  const assetById = useMemo(
+    () => new Map((paper?.visual_assets ?? []).map((asset) => [asset.asset_id, asset])),
+    [paper],
+  );
+  const currentQuestion = useMemo(
+    () => questions.find((question) => question.question_id === currentId) ?? questions[0],
+    [questions, currentId],
+  );
+  const visibleQuestions = useMemo(
+    () => filterQuestions(questions, activeFilter),
+    [questions, activeFilter],
+  );
   const answers = attempt?.answers ?? {};
   const review = attempt?.review ?? [];
-  const counts = countAttemptsByGroup(questions, answers);
   const attemptedCount = getAttemptedIds(answers).length;
   const reviewCount = review.length;
-  const currentIndex = questions.findIndex((question) => question.question_id === currentId);
+  const currentIndex = questions.findIndex((question) => question.question_id === currentQuestion?.question_id);
   const currentAnswer = currentQuestion ? answers[currentQuestion.question_id] : null;
   const questionAssets = currentQuestion ? getQuestionAssets(currentQuestion, assetById) : [];
   const stemAssets = questionAssets.filter((item) => !item.option_label);
   const isSubmitted = Boolean(attempt?.submitted);
   const remainingLabel = formatRemaining(remaining);
 
+  function clearToast() {
+    setToast('');
+    if (toastTimerRef.current) {
+      window.clearTimeout(toastTimerRef.current);
+      toastTimerRef.current = null;
+    }
+  }
+
   function startAttempt() {
     if (!paper) return;
-    const startAt = Date.now();
-    const fresh = { startAt, answers: {}, review: [], submitted: false, submittedAt: null };
+    clearToast();
+    const duration = paper.paper?.duration_minutes ?? 180;
+    const fresh = createFreshAttempt(paperId, duration);
     setAttempt(fresh);
-    setRemaining((paper.paper?.duration_minutes ?? 180) * 60);
+    setRemaining(duration * 60);
     setCurrentId(questions[0]?.question_id ?? null);
     setActiveFilter('PART A');
+    setShowPalette(false);
   }
 
   function restartAttempt() {
-    setAttempt(null);
+    if (!paper) return;
+    clearToast();
+    clearSavedAttempt(window.localStorage, paperId);
     setShowSubmit(false);
-    startAttempt();
+    const duration = paper.paper?.duration_minutes ?? 180;
+    const fresh = createFreshAttempt(paperId, duration);
+    saveAttempt(window.localStorage, paperId, fresh);
+    setAttempt(fresh);
+    setRemaining(duration * 60);
+    setCurrentId(questions[0]?.question_id ?? null);
+    setActiveFilter('PART A');
+    setShowPalette(false);
   }
 
-  function selectQuestion(question) {
+  function selectQuestion(questionOrId) {
+    const question = typeof questionOrId === 'string'
+      ? questions.find((item) => item.question_id === questionOrId)
+      : questionOrId;
+    if (!question) return;
     setCurrentId(question.question_id);
-    setActiveFilter(sectionGroup(question.section) === 'PART C' ? question.subsection ?? 'PART C' : question.section);
+    setActiveFilter((previousFilter) => getFilterForQuestion(question, previousFilter));
     setShowPalette(false);
   }
 
   function chooseSection(filter) {
     setActiveFilter(filter);
-    setShowPalette(false);
-    const first = questions.find((question) => filter === 'PART C'
-      ? question.section === 'PART C'
-      : filter === 'PART A' || filter === 'PART B'
-        ? question.section === filter
-        : question.subsection === filter);
-    if (first) setCurrentId(first.question_id);
+    const matching = filterQuestions(questions, filter);
+    if (matching.length > 0 && !matching.some((question) => question.question_id === currentQuestion?.question_id)) {
+      setCurrentId(matching[0].question_id);
+    }
   }
 
   function changeAnswer(label, checked) {
     if (!attempt || !currentQuestion || isSubmitted) return;
     const gate = canAttemptQuestion(currentQuestion, answers, questions, rules);
     if (!gate.allowed) {
-      setToast(`Attempt limit reached for ${sectionGroup(currentQuestion.section)}. Clear another response to answer this question.`);
-      window.setTimeout(() => setToast(''), 3200);
+      showToastMessage(`Attempt limit reached for ${sectionGroup(currentQuestion.section)}. Clear another response to answer this question.`);
       return;
     }
+
+    if (checked && gate.willExceedLimit) {
+      const group = sectionGroup(currentQuestion.section);
+      showToastMessage(
+        `${group}: ${gate.projectedAttempted} attempted (${gate.overLimit} over the ${gate.limit}-question limit). Per the June 2011 booklet, only the first ${gate.limit} will be evaluated.`,
+      );
+    }
+
     setAttempt((previous) => {
       const before = previous.answers[currentQuestion.question_id];
       const after = updateAnswerValue(currentQuestion, before, label, checked);
-      return { ...previous, answers: { ...previous.answers, [currentQuestion.question_id]: after } };
+      const nextAnswers = { ...previous.answers };
+      if (isAnswerPresent(after)) {
+        nextAnswers[currentQuestion.question_id] = after;
+      } else {
+        delete nextAnswers[currentQuestion.question_id];
+      }
+      return { ...previous, answers: nextAnswers };
     });
   }
 
@@ -252,7 +349,7 @@ export default function App() {
   }
 
   function submitAttempt() {
-    setAttempt((previous) => previous ? { ...previous, submitted: true, submittedAt: Date.now() } : previous);
+    setAttempt((previous) => (previous ? { ...previous, submitted: true, submittedAt: Date.now() } : previous));
     setShowSubmit(false);
   }
 
@@ -291,64 +388,136 @@ export default function App() {
           </aside>
         </main>
         <footer className="landing-footer">Built from the supplied June 2011 source package · Data version {paper.schema_version}</footer>
+        {toast && <div className="toast-message" role="status"><AlertCircle size={16} />{toast}</div>}
       </div>
     );
   }
 
   if (isSubmitted) {
-    return <Summary questions={questions} attempt={attempt} onRestart={restartAttempt} />;
+    return <Summary questions={questions} rules={rules} attempt={attempt} onRestart={restartAttempt} />;
   }
 
   const group = sectionGroup(currentQuestion.section);
+  const groupStatus = getSectionAttemptStatus(group, questions, answers, rules);
+  const allGroupStatuses = ['PART A', 'PART B', 'PART C'].map((item) => (
+    getSectionAttemptStatus(item, questions, answers, rules)
+  ));
   const currentReview = review.includes(currentQuestion.question_id);
   const selectedLabels = Array.isArray(currentAnswer) ? currentAnswer : currentAnswer ? [currentAnswer] : [];
   const optionVisuals = new Map(questionAssets.filter((item) => item.option_label).map((item) => [String(item.option_label), item.asset]));
   const currentStatus = getAttemptStatus(currentQuestion, answers, review);
-  const filteredSectionTitle = activeFilter === 'PART C' ? 'Part C · All units' : activeFilter;
-  const maxAttempts = getSectionLimit(group, rules);
-  const limitRemaining = Math.max(0, maxAttempts - counts[group]);
+  const activeUnitSection = partCUnits.find((section) => section.subsection_code === activeFilter);
+  const filteredSectionTitle = activeFilter === 'PART C'
+    ? 'Part C · All units'
+    : activeUnitSection
+      ? `Part C · ${activeUnitSection.subsection_code}`
+      : activeFilter;
+  const isPartCUnitActive = Boolean(activeUnitSection);
 
   return (
     <div className="exam-shell">
       <header className="exam-header">
         <div className="header-left"><div className="brand-mark small-mark">N</div><div className="header-title"><strong>NET Practice</strong><span>CSIR · Mathematical Sciences · June 2011</span></div></div>
-        <div className={`timer-chip ${remaining < 300 ? 'timer-danger' : ''}`}><Clock3 size={17} /><span>{remainingLabel}</span></div>
+        <div className={`timer-chip ${remaining < 300 ? 'timer-danger' : ''}`} aria-label={`Time remaining ${remainingLabel}`}><Clock3 size={16} /><span>{remainingLabel}</span></div>
         <button className="button submit-top" type="button" onClick={() => setShowSubmit(true)}><Send size={15} /> Submit</button>
       </header>
 
       <div className="exam-body">
-        <aside className={`left-sidebar ${showPalette ? '' : 'palette-collapsed'}`}>
-          <div className="side-heading"><div><span className="eyebrow">Question navigator</span><strong>{attemptedCount} / 120 attempted</strong></div><button type="button" className="icon-button mobile-only" onClick={() => setShowPalette(false)} aria-label="Hide question palette"><X size={17} /></button></div>
-          <div className="progress-track"><span style={{ width: `${(attemptedCount / Math.max(1, questions.length)) * 100}%` }} /></div>
-          <div className="part-tabs">
-            {['PART A', 'PART B', 'PART C'].map((item) => (
-              <button key={item} type="button" className={activeFilter === item || (item === 'PART C' && activeFilter.startsWith('Unit')) ? 'active' : ''} onClick={() => chooseSection(item)}>{item}</button>
-            ))}
+        {showPalette && (
+          <div
+            className="sidebar-backdrop mobile-only"
+            role="presentation"
+            onClick={() => setShowPalette(false)}
+          />
+        )}
+        <aside className={`left-sidebar ${showPalette ? 'palette-open' : 'palette-collapsed'}`} aria-label="Question navigator">
+          <div className="side-heading">
+            <div><span className="eyebrow">Question navigator</span><strong>{attemptedCount} / 120 attempted</strong></div>
+            <button type="button" className="icon-button mobile-only" onClick={() => setShowPalette(false)} aria-label="Hide question palette"><X size={18} /></button>
           </div>
-          <div className="unit-filter-row">
-            {paper.sections.filter((section) => section.section_code === 'PART C').map((section) => (
-              <button key={section.section_id} type="button" className={activeFilter === section.subsection_code ? 'active' : ''} onClick={() => chooseSection(section.subsection_code)}>{section.subsection_code}</button>
-            ))}
+          <div className="progress-track"><span style={{ width: `${(attemptedCount / Math.max(1, questions.length)) * 100}%` }} /></div>
+          <div className="part-tabs" role="group" aria-label="Exam parts">
+            {['PART A', 'PART B', 'PART C'].map((item) => {
+              const isExactActive = activeFilter === item;
+              const isParentActive = item === 'PART C' && isPartCUnitActive;
+              return (
+                <button
+                  key={item}
+                  type="button"
+                  aria-pressed={isExactActive || isParentActive}
+                  className={isExactActive ? 'active' : isParentActive ? 'active-parent' : ''}
+                  onClick={() => chooseSection(item)}
+                >
+                  {item}
+                </button>
+              );
+            })}
+          </div>
+          <div className="unit-filter-row" role="group" aria-label="Part C units">
+            {partCUnits.map((section) => {
+              const isActive = activeFilter === section.subsection_code;
+              return (
+                <button
+                  key={section.section_id}
+                  type="button"
+                  aria-pressed={isActive}
+                  className={isActive ? 'active' : ''}
+                  onClick={() => chooseSection(section.subsection_code)}
+                >
+                  {section.subsection_code}
+                </button>
+              );
+            })}
           </div>
           <div className="palette-title"><strong>{filteredSectionTitle}</strong><span>{visibleQuestions.length} questions</span></div>
-          <QuestionPalette questions={visibleQuestions} answers={answers} review={review} currentId={currentId} onSelect={selectQuestion} />
+          <QuestionPalette questions={visibleQuestions} answers={answers} review={review} currentId={currentQuestion.question_id} onSelect={selectQuestion} />
           <div className="palette-legend">
-            <span><i className="legend-dot answered" /> Answered</span><span><i className="legend-dot review" /> Review</span><span><i className="legend-dot empty" /> Not visited</span>
+            <span><i className="legend-dot answered" /> Answered</span><span><i className="legend-dot review" /> Review</span><span><i className="legend-dot empty" /> Unanswered</span>
           </div>
-          <div className="sidebar-limit"><span>{group} attempt limit</span><strong>{counts[group]} / {maxAttempts}</strong><small>{limitRemaining} remaining</small></div>
-          <button type="button" className="rules-button" onClick={() => setShowRules(!showRules)}><Info size={15} /> Exam instructions <ChevronDown size={15} className={showRules ? 'rotate' : ''} /></button>
+          <div className={`sidebar-limit ${groupStatus.exceedsLimit ? 'is-over-limit' : ''}`} data-testid="section-limit-box">
+            <span>{group} attempt limit</span>
+            <strong>{groupStatus.attempted} / {groupStatus.limit}</strong>
+            <small>
+              {groupStatus.exceedsLimit
+                ? `0 remaining · ${groupStatus.overLimit} over limit (first ${groupStatus.limit} evaluated per booklet)`
+                : `${groupStatus.remaining} remaining`}
+            </small>
+          </div>
+          <button type="button" className="rules-button" aria-expanded={showRules} onClick={() => setShowRules(!showRules)}><Info size={15} /> Exam instructions <ChevronDown size={15} className={showRules ? 'rotate' : ''} /></button>
           {showRules && <div className="rules-popover">{rules.map((rule) => <div key={rule.rule_id}><strong>{rule.rule_category.replaceAll('_', ' ')}</strong><p>{rule.rule_text}</p></div>)}</div>}
-          <button type="button" className="rules-button" onClick={() => setShowReferences(!showReferences)}><BookOpen size={15} /> Reference tables <ChevronDown size={15} className={showReferences ? 'rotate' : ''} /></button>
+          <button type="button" className="rules-button" aria-expanded={showReferences} onClick={() => setShowReferences(!showReferences)}><BookOpen size={15} /> Reference tables <ChevronDown size={15} className={showReferences ? 'rotate' : ''} /></button>
           {showReferences && <div className="reference-list">{(paper.visual_assets ?? []).filter((asset) => asset.asset_role === 'reference_table').map((asset) => <div key={asset.asset_id}><strong>{asset.purpose}</strong><VisualAsset asset={asset} /></div>)}</div>}
         </aside>
 
         <main className="question-main">
           <div className="question-toolbar">
-            <div><span className="section-tag">{currentQuestion.section}{currentQuestion.subsection ? ` · ${currentQuestion.subsection}` : ''}</span><span className="question-count">Question {currentQuestion.printed_question_number} of 120</span></div>
-            <div className="question-toolbar-right"><span className={`status-text ${selectedLabels.length ? 'status-answered' : ''}`}>{currentStatus}</span><button type="button" className="icon-button mobile-only" onClick={() => setShowPalette(true)} aria-label="Show question palette"><ListChecks size={17} /></button></div>
+            <div className="question-toolbar-left">
+              <span className="section-tag">{currentQuestion.section}{currentQuestion.subsection ? ` · ${currentQuestion.subsection}` : ''}</span>
+              <span className="question-count">Question {currentQuestion.printed_question_number} of 120</span>
+            </div>
+            <div className="question-toolbar-right">
+              <span className={`status-text ${selectedLabels.length ? 'status-answered' : ''}`}>{currentStatus}</span>
+              <button type="button" className="palette-trigger mobile-only" onClick={() => setShowPalette(true)} aria-label="Show question palette">
+                <ListChecks size={16} /><span>Palette</span>
+              </button>
+            </div>
           </div>
+
+          {groupStatus.exceedsLimit && (
+            <div className="over-limit-banner" role="status">
+              <AlertCircle size={16} />
+              <span>
+                <strong>{group}: {groupStatus.attempted} / {groupStatus.limit} attempted ({groupStatus.overLimit} over).</strong>{' '}
+                Per the June 2011 booklet, if more than {groupStatus.limit} are answered, only the first {groupStatus.limit} will be evaluated. All responses are preserved.
+              </span>
+            </div>
+          )}
+
           <article className="question-card">
-            <div className="question-card-top"><span className="question-number">Q{String(currentQuestion.printed_question_number).padStart(2, '0')}</span><span className="question-type">{questionIsMultiple(currentQuestion) ? 'Select one or more' : 'Select one option'}</span></div>
+            <div className="question-card-top">
+              <span className="question-number">Q{String(currentQuestion.printed_question_number).padStart(2, '0')}</span>
+              <span className="question-type">{questionIsMultiple(currentQuestion) ? 'Select one or more' : 'Select one option'}</span>
+            </div>
             <MathText className="question-text">{currentQuestion.question_text}</MathText>
             {stemAssets.map((item) => <VisualAsset key={item.asset_id} asset={item.asset} />)}
             <div className="options-heading"><span>Options</span>{questionIsMultiple(currentQuestion) && <small>More than one option may be correct in this original paper.</small>}</div>
@@ -367,16 +536,44 @@ export default function App() {
             <div className="question-source"><Info size={14} /><span>Primary source: {getQuestionSourceLabel(currentQuestion)}</span><span className="review-pending">Human verification pending</span></div>
           </article>
           <div className="question-actions">
-            <button type="button" className="button secondary" onClick={() => moveQuestion(-1)} disabled={currentIndex <= 0}><ArrowLeft size={16} /> Previous</button>
-            <div className="middle-actions"><button type="button" className={`button ${currentReview ? 'review-active' : 'secondary'}`} onClick={toggleReview}><Flag size={15} /> {currentReview ? 'Unmark review' : 'Mark for review'}</button><button type="button" className="button subtle" onClick={clearCurrent}><RotateCcw size={15} /> Clear response</button></div>
-            <button type="button" className="button primary" onClick={() => moveQuestion(1)} disabled={currentIndex >= questions.length - 1}>Save & Next <ArrowRight size={16} /></button>
+            <button type="button" className="button secondary action-prev" onClick={() => moveQuestion(-1)} disabled={currentIndex <= 0}><ArrowLeft size={16} /> Previous</button>
+            <div className="middle-actions">
+              <button type="button" className={`button ${currentReview ? 'review-active' : 'secondary'}`} onClick={toggleReview}><Flag size={15} /> {currentReview ? 'Unmark review' : 'Mark for review'}</button>
+              <button type="button" className="button subtle" onClick={clearCurrent}><RotateCcw size={15} /> Clear response</button>
+            </div>
+            <button type="button" className="button primary action-next" onClick={() => moveQuestion(1)} disabled={currentIndex >= questions.length - 1}>Save & Next <ArrowRight size={16} /></button>
           </div>
           <div className="bottom-note"><Save size={14} /> Your selections are automatically saved in this browser.</div>
         </main>
       </div>
 
-      {toast && <div className="toast-message"><AlertCircle size={16} />{toast}</div>}
-      {showSubmit && <div className="modal-backdrop" role="presentation" onClick={() => setShowSubmit(false)}><div className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-title" onClick={(event) => event.stopPropagation()}><button type="button" className="modal-close" onClick={() => setShowSubmit(false)} aria-label="Close"><X size={18} /></button><div className="modal-icon"><Send size={20} /></div><h2 id="submit-title">Submit this attempt?</h2><p>You have attempted <strong>{attemptedCount} of 120</strong> questions and marked <strong>{reviewCount}</strong> for review.</p><div className="modal-stat"><span>Unanswered</span><strong>{questions.length - attemptedCount}</strong></div><div className="summary-note"><Info size={17} /><span>No score will be calculated because this package does not contain an official answer key.</span></div><div className="modal-actions"><button className="button secondary" type="button" onClick={() => setShowSubmit(false)}>Continue practice</button><button className="button primary" type="button" onClick={submitAttempt}>Submit attempt</button></div></div></div>}
+      {toast && <div className="toast-message" role="status"><AlertCircle size={16} />{toast}</div>}
+      {showSubmit && (
+        <div className="modal-backdrop" role="presentation" onClick={() => setShowSubmit(false)}>
+          <div className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-title" onClick={(event) => event.stopPropagation()}>
+            <button type="button" className="modal-close" onClick={() => setShowSubmit(false)} aria-label="Close"><X size={18} /></button>
+            <div className="modal-icon"><Send size={20} /></div>
+            <h2 id="submit-title">Submit this attempt?</h2>
+            <p>You have attempted <strong>{attemptedCount} of 120</strong> questions and marked <strong>{reviewCount}</strong> for review.</p>
+            <div className="modal-stat"><span>Unanswered</span><strong>{questions.length - attemptedCount}</strong></div>
+            <div className="modal-part-summary">
+              {allGroupStatuses.map((status) => (
+                <div key={status.group} className="modal-part-row">
+                  <span>{status.group}</span>
+                  <strong className={status.exceedsLimit ? 'text-warning' : ''}>
+                    {status.attempted} / {status.limit}{status.exceedsLimit ? ` (+${status.overLimit} over)` : ''}
+                  </strong>
+                </div>
+              ))}
+            </div>
+            <div className="summary-note"><Info size={17} /><span>No score will be calculated because this package does not contain an official answer key.</span></div>
+            <div className="modal-actions">
+              <button className="button secondary" type="button" onClick={() => setShowSubmit(false)}>Continue practice</button>
+              <button className="button primary" type="button" onClick={submitAttempt}>Submit attempt</button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -6,7 +6,7 @@ export default function QuestionPalette({ questions, answers, review, currentId,
   const attempted = new Set(getAttemptedIds(answers));
   const reviewSet = new Set(review);
   return (
-    <div className="palette-grid">
+    <div className="palette-grid" data-testid="question-palette">
       {questions.map((question) => {
         const id = question.question_id;
         const isAnswered = attempted.has(id);
@@ -17,11 +17,13 @@ export default function QuestionPalette({ questions, answers, review, currentId,
             key={id}
             type="button"
             className={`palette-number ${current ? 'is-current' : ''} ${isAnswered ? 'is-answered' : ''} ${isReview ? 'is-review' : ''}`}
-            onClick={() => onSelect(id)}
+            onClick={() => onSelect(question)}
+            aria-current={current ? 'true' : undefined}
             aria-label={`Question ${question.printed_question_number}${isAnswered ? ', answered' : ', unanswered'}${isReview ? ', marked for review' : ''}`}
           >
-            {isAnswered ? <Check size={13} strokeWidth={3} /> : question.printed_question_number}
-            {isReview && <Flag size={10} className="palette-flag" />}
+            <span className="palette-num">{question.printed_question_number}</span>
+            {isAnswered && <Check size={9} strokeWidth={3} className="palette-check" aria-hidden="true" />}
+            {isReview && <Flag size={9} className="palette-flag" aria-hidden="true" />}
           </button>
         );
       })}

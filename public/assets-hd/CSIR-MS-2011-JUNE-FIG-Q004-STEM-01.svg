@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210" role="img" aria-label="Input waveform V_input showing positive half-sine pulses">
+  <title>Input waveform V_input showing positive half-sine pulses</title>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="12" fill="#ffffff" stroke="#dde3ef" stroke-width="1.5" />
+
+  <line x1="76" y1="52" x2="352" y2="52" stroke="#edf0f7" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="76" y1="164" x2="352" y2="164" stroke="#edf0f7" stroke-width="1" stroke-dasharray="4 4" />
+    <path d="M 76 108 C 94 36, 152 36, 170 108 Z" fill="rgba(52, 91, 232, 0.11)" />
+  <path d="M 250 108 C 268 36, 326 36, 344 108 Z" fill="rgba(52, 91, 232, 0.11)" />
+  <line x1="76" y1="26" x2="76" y2="188" stroke="#172033" stroke-width="2" stroke-linecap="round" />
+  <line x1="76" y1="108" x2="352" y2="108" stroke="#172033" stroke-width="2" stroke-linecap="round" />
+    <path d="M 76 108 C 94 36, 152 36, 170 108" fill="none" stroke="#345be8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170 108 L 250 108" fill="none" stroke="#345be8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 250 108 C 268 36, 326 36, 344 108" fill="none" stroke="#345be8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text transform="translate(46, 126) rotate(-90)" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" font-weight="700" fill="#172033">V<tspan font-family="'DM Sans', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-style="normal" font-weight="600" font-size="12" dy="4">input</tspan></text>
+
+</svg>
