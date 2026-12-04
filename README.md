@@ -107,7 +107,7 @@ Do not proceed to the multi-year import until the June 2011 first milestone is s
 
 ## Multi-year extension — June 2015 Set A
 
-A data review and implementation handoff for **CSIR NET Mathematical Sciences, June 2015, Set A** is in [AI_STUDIO_HANDOFF_2015.md](AI_STUDIO_HANDOFF_2015.md). Attach the prepared `CSIR-NET-AI-STUDIO-HANDOFF.zip` in Google AI Studio; it contains the extracted June 2015 English/Hindi data, separate answer key, visual crops, schemas, SQL, batch outputs and review files.
+A data review and implementation handoff for **CSIR NET Mathematical Sciences, June 2015, Set A** is in [AI_STUDIO_HANDOFF_2015.md](AI_STUDIO_HANDOFF_2015.md). Google AI Studio does not accept the ZIP upload. Use `docs/2015_AI_STUDIO_REPO_IMPORT.md` to upload the extracted files directly into this repository. The actual 2015 data files are not yet committed; only the handoff documentation and folder README are present. Do not begin 2015 integration until the extracted files and assets have been uploaded.
 
 Import the 2015 files under `data/papers/2015-JUNE-SET-A/`. They use a different source format from the 2011 master JSON, so add adapters and a shared runtime model rather than rewriting either source. Keep the answer key out of public/static assets.
 
