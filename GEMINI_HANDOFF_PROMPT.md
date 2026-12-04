@@ -36,6 +36,10 @@ The project currently provides a React/Vite practice UI with:
 
 The supplied older `EXAM-PREVIEW.html` is kept under `source-package/` for traceability. It is an old reference artifact, not the app entry point. Do not copy its script into the new app.
 
+## June 2015 repository data import note
+
+Do not ask the user to attach a ZIP to Google AI Studio. Read `AI_STUDIO_HANDOFF_2015.md` and `docs/2015_AI_STUDIO_REPO_IMPORT.md`. As of the current documentation commit, only the 2015 folder README is present; the extracted data files and PNGs are not yet committed. Verify their existence before starting integration. If missing, list exact paths and ask the user to upload the extracted files directly to GitHub. Never claim to have loaded data that is not in the repository.
+
 ## Build the next version
 
 First stabilize this June 2011 paper. Add:
