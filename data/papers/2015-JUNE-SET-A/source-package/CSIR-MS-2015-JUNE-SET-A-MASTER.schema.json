@@ -1,0 +1,445 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pyq-database.local/schemas/csir-ms-2015-june-set-a-master.schema.json",
+  "title": "CSIR-UGC NET Mathematical Sciences June 2015 Set A — Master JSON Schema",
+  "description": "Validates language-specific question databases (ENGLISH.json, HINDI.json) and the separate answer key database (ANSWER-KEY.json).",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/question_database"
+    },
+    {
+      "$ref": "#/$defs/answer_key_database"
+    }
+  ],
+  "$defs": {
+    "question_database": {
+      "type": "object",
+      "required": [
+        "metadata",
+        "examination_instructions",
+        "visual_assets",
+        "questions"
+      ],
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "project",
+            "database_language",
+            "exam_session",
+            "subject",
+            "paper_set",
+            "total_batches_merged",
+            "total_source_images",
+            "all_questions_extracted",
+            "human_verification_complete",
+            "counts"
+          ],
+          "properties": {
+            "schema_version": {
+              "type": "string"
+            },
+            "project": {
+              "type": "string"
+            },
+            "database_language": {
+              "type": "string",
+              "enum": [
+                "en",
+                "hi"
+              ]
+            },
+            "exam_session": {
+              "type": "string",
+              "const": "June 2015"
+            },
+            "subject": {
+              "type": "string",
+              "const": "Mathematical Sciences"
+            },
+            "paper_set": {
+              "type": "string",
+              "const": "A"
+            },
+            "total_batches_merged": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "total_source_images": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "all_questions_extracted": {
+              "type": "boolean"
+            },
+            "human_verification_complete": {
+              "type": "boolean"
+            },
+            "counts": {
+              "type": "object"
+            },
+            "answer_key_reference": {
+              "type": "object"
+            }
+          }
+        },
+        "examination_instructions": {
+          "type": "object"
+        },
+        "visual_assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "asset_filename",
+              "related_question_id",
+              "shared_languages",
+              "original_source_image_filename",
+              "printed_page_number",
+              "short_description",
+              "extraction_status",
+              "verification_status"
+            ],
+            "properties": {
+              "asset_filename": {
+                "type": "string",
+                "pattern": "^2015-JUNE-A-Q[0-9]{3}-FIG[0-9]{2}\\.png$"
+              },
+              "related_question_id": {
+                "type": "string",
+                "pattern": "^2015-JUNE-A-Q[0-9]{3}$"
+              },
+              "shared_languages": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "en",
+                    "hi"
+                  ]
+                }
+              },
+              "original_source_image_filename": {
+                "type": "string"
+              },
+              "printed_page_number": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "crop_box_px": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "dimensions_px": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "short_description": {
+                "type": "string"
+              },
+              "extraction_status": {
+                "type": "string"
+              },
+              "verification_status": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "language",
+              "original_question_number",
+              "exam_session",
+              "subject",
+              "paper_set",
+              "section",
+              "subsection",
+              "question_text",
+              "options",
+              "visual_asset_ids",
+              "source_image_filenames",
+              "printed_page_numbers",
+              "completeness_status",
+              "transcription_status",
+              "review_issues",
+              "answer",
+              "answer_source",
+              "solution",
+              "solution_source"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^2015-JUNE-A-Q[0-9]{3}$"
+              },
+              "language": {
+                "type": "string",
+                "enum": [
+                  "en",
+                  "hi"
+                ]
+              },
+              "original_question_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "exam_session": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "paper_set": {
+                "type": "string"
+              },
+              "section": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subsection": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "question_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "options": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "label",
+                    "text"
+                  ],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "visual_asset_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_image_filenames": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "printed_page_numbers": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "completeness_status": {
+                "type": "string",
+                "enum": [
+                  "COMPLETE",
+                  "INCOMPLETE_AT_BATCH_BOUNDARY",
+                  "MISSING"
+                ]
+              },
+              "transcription_status": {
+                "type": "string",
+                "enum": [
+                  "TRANSCRIBED_UNVERIFIED",
+                  "NEEDS_HUMAN_REVIEW",
+                  "VERIFIED_AGAINST_SOURCE",
+                  "MISSING"
+                ]
+              },
+              "review_issues": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "answer": {
+                "type": "null"
+              },
+              "answer_source": {
+                "type": "null"
+              },
+              "solution": {
+                "type": "null"
+              },
+              "solution_source": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      }
+    },
+    "answer_key_database": {
+      "type": "object",
+      "required": [
+        "metadata",
+        "answers"
+      ],
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "project",
+            "exam",
+            "exam_session",
+            "subject",
+            "paper_set",
+            "source_document",
+            "security_notice",
+            "marking_rules_from_june_2015_cover",
+            "verification_status",
+            "counts"
+          ]
+        },
+        "answers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "question_id",
+              "original_question_number",
+              "section",
+              "correct_options",
+              "answer_key_notation",
+              "option_count_in_key",
+              "evaluation_mode",
+              "answer_status",
+              "secondary_statuses",
+              "changed_in_final_key_bold",
+              "mapped_to_english",
+              "mapped_to_hindi",
+              "option_order_consistent_en_hi",
+              "verification_status",
+              "source_filename",
+              "printed_page_number",
+              "remarks"
+            ],
+            "properties": {
+              "question_id": {
+                "type": "string",
+                "pattern": "^2015-JUNE-A-Q[0-9]{3}$"
+              },
+              "original_question_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "section": {
+                "type": "string"
+              },
+              "correct_options": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "answer_key_notation": {
+                "type": "string"
+              },
+              "option_count_in_key": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "evaluation_mode": {
+                "type": "string",
+                "enum": [
+                  "SINGLE_EXACT",
+                  "ANY_ONE_OF_ACCEPTED_OPTIONS",
+                  "ALL_REQUIRED_NO_PARTIAL_CREDIT",
+                  "BONUS_ALL_CANDIDATES",
+                  "CANCELLED"
+                ]
+              },
+              "answer_status": {
+                "type": "string",
+                "enum": [
+                  "ANSWER_CONFIRMED_IN_SOURCE",
+                  "MULTIPLE_OPTIONS_ACCEPTED",
+                  "QUESTION_CANCELLED",
+                  "BONUS_MARKS",
+                  "PROVISIONAL_ANSWER",
+                  "REVISED_ANSWER",
+                  "MISSING_FROM_KEY",
+                  "NEEDS_HUMAN_REVIEW"
+                ]
+              },
+              "secondary_statuses": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "changed_in_final_key_bold": {
+                "type": "boolean"
+              },
+              "mapped_to_english": {
+                "type": "boolean"
+              },
+              "mapped_to_hindi": {
+                "type": "boolean"
+              },
+              "option_order_consistent_en_hi": {
+                "type": "boolean"
+              },
+              "verification_status": {
+                "type": "string"
+              },
+              "source_filename": {
+                "type": "string"
+              },
+              "printed_page_number": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "remarks": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

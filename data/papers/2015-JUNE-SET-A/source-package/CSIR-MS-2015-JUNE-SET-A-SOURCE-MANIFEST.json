@@ -1,0 +1,849 @@
+{
+  "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+  "exam_session": "June 2015",
+  "subject": "Mathematical Sciences",
+  "paper_set": "A",
+  "total_batches_processed": 3,
+  "total_source_images_processed": 30,
+  "printed_pages_identified": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "unnumbered_pages_identified": [
+    "mathA_June2015.jpg (Cover & Hindi instructions)"
+  ],
+  "missing_printed_pages": [
+    {
+      "printed_page_number": 2,
+      "expected_filename": "mathA_June2015(1).jpg",
+      "impact": "No questions missing (Q001 begins on page 3; Q120 ends on page 31). Likely blank inside cover or English instructions page."
+    }
+  ],
+  "printed_section_headers_observed": [
+    {
+      "raw_printed_text": "भाग /PART 'A'",
+      "english_section_value": "PART 'A'",
+      "hindi_section_value": "भाग 'A'",
+      "source_image": "mathA_June2015(2).jpg",
+      "printed_page_number": 3,
+      "first_question_id": "2015-JUNE-A-Q001"
+    },
+    {
+      "raw_printed_text": "भाग \\PART 'B'",
+      "english_section_value": "PART 'B'",
+      "hindi_section_value": "भाग 'B'",
+      "source_image": "mathA_June2015(7).jpg",
+      "printed_page_number": 8,
+      "first_question_id": "2015-JUNE-A-Q021"
+    },
+    {
+      "raw_printed_text": "भाग \\PART 'C'",
+      "english_section_value": "PART 'C'",
+      "hindi_section_value": "भाग 'C'",
+      "source_image": "mathA_June2015(15).jpg",
+      "printed_page_number": 16,
+      "first_question_id": "2015-JUNE-A-Q061"
+    }
+  ],
+  "visual_assets_manifest": [
+    {
+      "asset_filename": "2015-JUNE-A-Q003-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q003",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(2).jpg",
+      "printed_page_number": 3,
+      "crop_box_px": [
+        430,
+        116,
+        620,
+        291
+      ],
+      "dimensions_px": [
+        190,
+        175
+      ],
+      "short_description": "Circle with horizontal diameter AB and perpendicular chord CD intersecting AB at point P (language-neutral labels A, B, C, D, P).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q004-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q004",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(2).jpg",
+      "printed_page_number": 3,
+      "also_printed_on": "mathA_June2015(3).jpg (printed page 4, identical language-neutral labels)",
+      "crop_box_px": [
+        432,
+        661,
+        622,
+        833
+      ],
+      "dimensions_px": [
+        190,
+        172
+      ],
+      "short_description": "Geometric figure showing intersecting line segments forming exterior angles marked 130, 130, 130 and interior angle marked x (language-neutral labels).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q013-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q013",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(4).jpg",
+      "printed_page_number": 5,
+      "also_printed_on": "mathA_June2015(5).jpg (printed page 6, identical language-neutral labels)",
+      "crop_box_px": [
+        435,
+        572,
+        632,
+        736
+      ],
+      "dimensions_px": [
+        197,
+        164
+      ],
+      "short_description": "Circular ring with diametrically opposite points A and B and directional crawling arrows pointing upward along the upper semicircle towards each other (language-neutral labels A, B).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    },
+    {
+      "asset_filename": "2015-JUNE-A-Q014-FIG01.png",
+      "related_question_id": "2015-JUNE-A-Q014",
+      "shared_languages": [
+        "en",
+        "hi"
+      ],
+      "original_source_image_filename": "mathA_June2015(5).jpg",
+      "printed_page_number": 6,
+      "language_label_note": "Both English and Hindi questions on printed page 6 print identical English axis and curve labels ('Medals Won', 'Year', 'Total', 'Gold'). Extracted from the larger left-column figure.",
+      "crop_box_px": [
+        109,
+        388,
+        324,
+        616
+      ],
+      "dimensions_px": [
+        215,
+        228
+      ],
+      "short_description": "Dual line graph plotting 'Medals Won' (0-110) against 'Year' (1990-2014) with solid 'Total' curve (32, 24, 25, 69, 58, 101, 64) and dashed 'Gold' curve (13, 6, 7, 22, 18, 38, 14).",
+      "extraction_status": "EXTRACTED_RAW_SOURCE_PIXELS",
+      "verification_status": "UNVERIFIED_PENDING_HUMAN_REVIEW"
+    }
+  ],
+  "source_images_by_printed_page_order": [
+    {
+      "original_filename": "mathA_June2015.jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 1,
+      "printed_page_number": null,
+      "page_type": "cover_and_instructions",
+      "language_edition": "Hindi-medium bilingual booklet (H)",
+      "question_numbers_present": [],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Cover page with booklet code A, subject code 4, serial 3607, H indicator, duration 3:00 hours, max marks 200, and 12 printed Hindi instructions."
+    },
+    {
+      "original_filename": "mathA_June2015(2).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 2,
+      "printed_page_number": 3,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains printed section header \"भाग /PART 'A'\", Q1-Q3 complete (Hindi + English; Q3 has shared circle diagram), and Q4 Hindi complete + geometric diagram (Q4 English expected on printed page 4 in Batch 3)."
+    },
+    {
+      "original_filename": "mathA_June2015(3).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 3,
+      "printed_page_number": 4,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q4 English from Batch 2 p. 3 (shares 2015-JUNE-A-Q004-FIG01.png); Q5-Q7 complete; Q8 Hindi complete + Q8 English stem (options continue on p. 5)."
+    },
+    {
+      "original_filename": "mathA_June2015(4).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 5,
+      "printed_page_number": 5,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q8 English; Q9-Q12 complete; Q13 Hindi complete + shared circle diagram (2015-JUNE-A-Q013-FIG01.png)."
+    },
+    {
+      "original_filename": "mathA_June2015(5).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 6,
+      "printed_page_number": 6,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q13 English (shares 2015-JUNE-A-Q013-FIG01.png); Q14 complete (shares 2015-JUNE-A-Q014-FIG01.png); Q15 complete; Q16 Hindi stem starts at bottom right."
+    },
+    {
+      "original_filename": "mathA_June2015(6).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 7,
+      "printed_page_number": 7,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE_MINOR_MARGIN_CLIPPING",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q16 Hindi + Q16 English; Q17-Q20 complete. Minor right-margin clipping on Q20 English step (2) ('ar' for 'are')."
+    },
+    {
+      "original_filename": "mathA_June2015(7).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 8,
+      "printed_page_number": 8,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains printed section header \"भाग \\PART 'B'\" and boxed 'UNIT - 1' header; Q21-Q25 complete; Q26 Hindi stem + options 1-2 at bottom right."
+    },
+    {
+      "original_filename": "mathA_June2015(8).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 9,
+      "printed_page_number": 9,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q26 Hindi + Q26 English; Q27-Q30 complete; Q31 Hindi complete + Q31 English stem and options 1-2 (options 3-4 continue on p. 10)."
+    },
+    {
+      "original_filename": "mathA_June2015(9).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 10,
+      "printed_page_number": 10,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q31 English; Q32 complete; boxed 'UNIT - 2' header before Q33 (resolving Batch 1 REV-B1-001 for Q35-Q40); Q33-Q34 complete."
+    },
+    {
+      "original_filename": "mathA_June2015(10).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 2,
+      "printed_page_number": 11,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q35-Q40 complete (Hindi + English), printed 'UNIT - 3' header box before Q41, and Q41 Hindi version only (English continues on printed page 12). Alphabetical filename ordering jumped from cover page to printed page 11; printed pages 2-10 not present in Batch 1."
+    },
+    {
+      "original_filename": "mathA_June2015(11).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 3,
+      "printed_page_number": 12,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q41 English version (completing Q41 from page 11), Q42-Q45 complete, and Q46 Hindi complete + English stem and options 1-2 (options 3-4 continue on page 13)."
+    },
+    {
+      "original_filename": "mathA_June2015(12).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 4,
+      "printed_page_number": 13,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q46 English options 3-4 (completing Q46), Q47-Q48 complete, printed 'UNIT - 4' header box before Q49, Q49-Q51 complete, and Q52 Hindi stem + options 1-2 (continues on page 14)."
+    },
+    {
+      "original_filename": "mathA_June2015(13).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 5,
+      "printed_page_number": 14,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q52 Hindi options 3-4 + English complete (completing Q52), Q53-Q54 complete, and Q55 Hindi complete + English stem only (English options continue on page 15)."
+    },
+    {
+      "original_filename": "mathA_June2015(14).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 6,
+      "printed_page_number": 15,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q55 English options 1-4 (completing Q55), Q56-Q57 complete, and Q58 Hindi complete + English stem and options 1-2 (options 3-4 continue on page 16)."
+    },
+    {
+      "original_filename": "mathA_June2015(15).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 7,
+      "printed_page_number": 16,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q58 English options 3-4 (completing Q58), Q59-Q60 complete, printed section header \"भाग \\PART 'C'\" and 'UNIT - 1' header box before Q61, and Q61-Q62 complete."
+    },
+    {
+      "original_filename": "mathA_June2015(16).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 8,
+      "printed_page_number": 17,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q63-Q66 complete, and Q67 Hindi complete + English stem and options 1-2 (options 3-4 continue on page 18)."
+    },
+    {
+      "original_filename": "mathA_June2015(17).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 9,
+      "printed_page_number": 18,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q67 English options 3-4 (completing Q67), Q68-Q70 complete, Q71 Hindi complete (English continues on page 19), and footer print code 'S/15 CRS/2015—4AH—2B'."
+    },
+    {
+      "original_filename": "mathA_June2015(18).jpg",
+      "batch_number": 1,
+      "upload_order_in_batch": 10,
+      "printed_page_number": 19,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q71 English complete (completing Q71), Q72-Q73 complete, and Q74 Hindi complete only; Q74 English version is cut off at Batch 1 boundary (expected on printed page 20 in a subsequent batch)."
+    },
+    {
+      "original_filename": "mathA_June2015(19).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 1,
+      "printed_page_number": 20,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q74 English (completing Q74 from Batch 1 page 19), and Q75-Q78 complete (Hindi + English)."
+    },
+    {
+      "original_filename": "mathA_June2015(20).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 3,
+      "printed_page_number": 21,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        79,
+        80,
+        81
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains boxed 'UNIT - 2' header and Q79-Q81 complete (Hindi + English)."
+    },
+    {
+      "original_filename": "mathA_June2015(21).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 4,
+      "printed_page_number": 22,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q82-Q86 complete (Hindi + English) and Q87 Hindi complete (Q87 English continues on page 23)."
+    },
+    {
+      "original_filename": "mathA_June2015(22).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 5,
+      "printed_page_number": 23,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q87 English (completing Q87), Q88-Q90 complete, boxed 'UNIT - 3' header, and Q91 complete."
+    },
+    {
+      "original_filename": "mathA_June2015(23).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 6,
+      "printed_page_number": 24,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q92-Q95 complete, Q96 Hindi complete, and Q96 English stem (Q96 English options continue on page 25)."
+    },
+    {
+      "original_filename": "mathA_June2015(24).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 7,
+      "printed_page_number": 25,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q96 English options 1-4 (completing Q96) and Q97-Q101 complete."
+    },
+    {
+      "original_filename": "mathA_June2015(25).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 8,
+      "printed_page_number": 26,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        102,
+        103,
+        104,
+        105
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q102 complete, boxed 'UNIT - 4' header, and Q103-Q105 complete."
+    },
+    {
+      "original_filename": "mathA_June2015(26).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 9,
+      "printed_page_number": 27,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        106,
+        107,
+        108,
+        109
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q106-Q108 complete, Q109 Hindi complete, and Q109 English stem (Q109 English options continue on page 28)."
+    },
+    {
+      "original_filename": "mathA_June2015(27).jpg",
+      "batch_number": 2,
+      "upload_order_in_batch": 10,
+      "printed_page_number": 28,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        109,
+        110,
+        111,
+        112
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Contains Q109 English options 1-4 (completing Q109), Q110-Q111 complete, Q112 Hindi complete, and Q112 English partial stem (cut off at Batch 2 boundary; continues on printed page 29 in Batch 3)."
+    },
+    {
+      "original_filename": "mathA_June2015(28).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 1,
+      "printed_page_number": 29,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q112 English from Batch 2 p. 28; Q113-Q115 complete; Q116 Hindi stem starts at bottom right."
+    },
+    {
+      "original_filename": "mathA_June2015(29).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 2,
+      "printed_page_number": 30,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        116,
+        117,
+        118,
+        119
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Completes Q116 Hindi + Q116 English; Q117-Q118 complete; Q119 Hindi equations start at bottom right."
+    },
+    {
+      "original_filename": "mathA_June2015(30).jpg",
+      "batch_number": 3,
+      "upload_order_in_batch": 4,
+      "printed_page_number": 31,
+      "page_type": "questions",
+      "language_edition": "bilingual_hi_en",
+      "question_numbers_present": [
+        119,
+        120
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT",
+      "notes": "Final printed question page: completes Q119 Hindi + Q119 English; Q120 complete (Hindi + English)."
+    }
+  ],
+  "answer_key_sources": [
+    {
+      "original_filename": "mathkey_June2015-1.jpg",
+      "document_type": "answer_key",
+      "printed_page_number": null,
+      "header_text_verbatim": "JOINT CSIR-UGC-JRF/NET JUNE 2015 FINAL ANSWER KEY BOOKLET A MATHEMATICAL SCIENCE (ENGLISH & BILINGUAL)",
+      "footnote_verbatim": "Change in key indicated in bold",
+      "source_declared_status": "FINAL_ANSWER_KEY",
+      "explicitly_labeled_official_in_document": false,
+      "sets_contained": [
+        "A"
+      ],
+      "question_numbers_covered": "1-120",
+      "bold_revised_question_numbers": [
+        31,
+        38
+      ],
+      "image_dimensions_px": [
+        791,
+        1024
+      ],
+      "image_quality_status": "READABLE",
+      "orientation": "UPRIGHT"
+    }
+  ],
+  "total_source_files_including_answer_key": 31
+}

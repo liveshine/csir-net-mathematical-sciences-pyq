@@ -1,0 +1,70 @@
+{
+  "project": "CSIR-UGC NET Mathematical Sciences — June 2015 — Set A",
+  "source_filename": "mathkey_June2015-1.jpg",
+  "summary": {
+    "total_answer_key_review_issues": 3,
+    "unclear_answers": [],
+    "missing_answers": [],
+    "duplicate_answer_entries": [],
+    "question_number_mismatches": [],
+    "option_label_mismatches": [],
+    "revised_bold_questions": [
+      "2015-JUNE-A-Q031",
+      "2015-JUNE-A-Q038"
+    ],
+    "part_b_multiple_options_accepted": [
+      "2015-JUNE-A-Q031"
+    ],
+    "part_c_all_four_options_correct": [
+      "2015-JUNE-A-Q082",
+      "2015-JUNE-A-Q083",
+      "2015-JUNE-A-Q109",
+      "2015-JUNE-A-Q116"
+    ],
+    "provisional_vs_final_conflicts": [
+      "Provisional key was not provided; bold formatting in mathkey_June2015-1.jpg indicates Q31 ('1&2') and Q38 ('4') were changed in the final key."
+    ],
+    "questions_requiring_human_review": [
+      "2015-JUNE-A-Q031",
+      "2015-JUNE-A-Q038"
+    ]
+  },
+  "issues": [
+    {
+      "issue_id": "AK-REV-001",
+      "question_id": null,
+      "original_question_number": null,
+      "source_filename": "mathkey_June2015-1.jpg",
+      "printed_page_number": null,
+      "category": "SOURCE_AUTHORITY_VERIFICATION",
+      "exact_problem": "Header prints 'JOINT CSIR-UGC-JRF/NET JUNE 2015 FINAL ANSWER KEY BOOKLET A MATHEMATICAL SCIENCE (ENGLISH & BILINGUAL)' and footnote prints 'Change in key indicated in bold'. The image does not contain an explicit 'Official' label, CSIR logo, signature, or release date, and no provisional answer key was supplied to show the prior values before the bolded revisions.",
+      "what_is_readable": "Complete 120-row answer key table for Set A with bold highlighting on Q31 ('1&2') and Q38 ('4').",
+      "what_is_uncertain": "Provenance chain establishing official CSIR publication and pre-revision provisional answers for Q31 and Q38.",
+      "what_needs_human_checking": "Confirm source authenticity against official CSIR HRDG archives; optionally attach provisional key if historical tracking is desired."
+    },
+    {
+      "issue_id": "AK-REV-002",
+      "question_id": "2015-JUNE-A-Q031",
+      "original_question_number": 31,
+      "source_filename": "mathkey_June2015-1.jpg",
+      "printed_page_number": null,
+      "category": "REVISED_BOLD_AND_MULTIPLE_OPTIONS_ACCEPTED_PART_B",
+      "exact_problem": "Q31 (PART 'B', single-choice section) is printed in bold as '1&2' in the final answer key, indicating both a revision from the provisional key and acceptance of multiple options (either 1 or 2).",
+      "what_is_readable": "Bold '1&2' clearly printed in Key column for Q31.",
+      "what_is_uncertain": "Original provisional answer before final revision (provisional key not supplied).",
+      "what_needs_human_checking": "Confirm website scoring engine evaluates Part B '1&2' with ANY_ONE_OF_ACCEPTED_OPTIONS logic (credit if user selects 1 OR 2), distinct from Part C comma-separated ALL_REQUIRED logic."
+    },
+    {
+      "issue_id": "AK-REV-003",
+      "question_id": "2015-JUNE-A-Q038",
+      "original_question_number": 38,
+      "source_filename": "mathkey_June2015-1.jpg",
+      "printed_page_number": null,
+      "category": "REVISED_BOLD_ANSWER",
+      "exact_problem": "Q38 (PART 'B') is printed in bold as '4' in the final answer key, indicating a change from the provisional key (aligns with REV-B1-002 where printed paper asks for cardinality of R rather than R/I).",
+      "what_is_readable": "Bold '4' clearly printed in Key column for Q38.",
+      "what_is_uncertain": "Original provisional answer before final revision (provisional key not supplied).",
+      "what_needs_human_checking": "Confirm bold '4' against source image and retain REVISED_ANSWER provenance."
+    }
+  ]
+}
