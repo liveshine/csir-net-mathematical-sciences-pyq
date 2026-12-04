@@ -103,3 +103,12 @@ Use the repository or ZIP as the starting codebase. Begin with `GEMINI_HANDOFF_P
 5. Add exam selection, paper/session metadata, and tests for all added papers.
 
 Do not proceed to the multi-year import until the June 2011 first milestone is stable.
+
+
+## Multi-year extension — June 2015 Set A
+
+A data review and implementation handoff for **CSIR NET Mathematical Sciences, June 2015, Set A** is in [AI_STUDIO_HANDOFF_2015.md](AI_STUDIO_HANDOFF_2015.md). Attach the prepared `CSIR-NET-AI-STUDIO-HANDOFF.zip` in Google AI Studio; it contains the extracted June 2015 English/Hindi data, separate answer key, visual crops, schemas, SQL, batch outputs and review files.
+
+Import the 2015 files under `data/papers/2015-JUNE-SET-A/`. They use a different source format from the 2011 master JSON, so add adapters and a shared runtime model rather than rewriting either source. Keep the answer key out of public/static assets.
+
+The 2011 app remains the baseline. The next milestone is a paper registry, adapters, bilingual switching and paper-specific scoring with automated tests. Preserve all unresolved 2015 review issues and the user's clarification that printed page 2 is a rough-work page.
